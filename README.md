@@ -244,7 +244,20 @@ Whole-genome analysis of Pocilloporidae corals using Cactus and the HAL toolkit,
 ```bash
 source <path to CACTUS>/cactus-bin-v3.0.1/venv-cactus-v3.0.1/bin/activate
 
-# run
+# results_wga_Pocilloporidae/index_cactus.Pocilloporidae_br.txt is a cactus index with a guide tree with branch lengths
+cat results_wga_Pocilloporidae/index_cactus.Pocilloporidae_br.txt 
+# ((Madsen:0.0406808,Madaur:0.0403903)Madracis:0.0898122,((((Pocmea:0.0269464,Pocgra:0.00978632)PocN6:0.0061164,Pocver:0.00586116)PocN5:0.00461849,Pocdam:0.0239541)Pocillopora:0.0467004,(Spis:0.00266905,Spisaq:0.0194564)Stylophora:0.0527037)StyPoc:0.0898122)Pocilloporidae;
+# Spis    ../data/reference/Spis_gDNA.fasta
+# Spisaq  ../data/reference/Spisaq_gDNA.fasta
+# Pocdam  ../data/reference/Pocdam_gDNA.fasta
+# Pocver  ../data/reference/Pocver_gDNA.fasta
+# Pocgra  ../data/reference/Pocgra_gDNA.fasta
+# Pocmea  ../data/reference/Pocmea_gDNA.fasta
+# Madaur  ../data/reference/Madaur_gDNA.fasta
+# Madsen  ../data/reference/Madsen_gDNA.fasta
+# check SM for data sources for the genomes
+
+# run cactus for WGA
 cactus results_wga_Pocilloporidae/results_wga_cactus_Pocilloporidae_br results_wga_Pocilloporidae/index_cactus.Pocilloporidae_br.txt results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal  --maxCores 24
 
 # hal to MAF
