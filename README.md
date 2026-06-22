@@ -6,6 +6,9 @@
   - [Analyses](#analyses)
     - [Annotation of cell types from the new transcriptomic time-course](#annotation-of-cell-types-from-the-new-transcriptomic-time-course)
     - [Analysis of metacells of the new transcriptomic time-course](#analysis-of-metacells-of-the-new-transcriptomic-time-course)
+  - [Comparative genomic analyses](#comparative-genomic-analyses)
+    - [LePin phylogenetic analysis](#lepin-phylogenetic-analysis)
+    - [Whole-genome alignments](#whole-genome-alignments)
 - [Coda](#coda)
 
 
@@ -26,6 +29,7 @@ Here, we present single-cell transcriptomic atlas of the transcriptional respons
 This repository is organised as follows:
 
 - `results_scatlas/`: results from the scRNA-seq atlas, including differential gene expression analyses along stages in the stress time-course, gene module delineation, etc.
+- `results_genomic_analysis`: results from comparative genomic analyses (whole-genome analyses, gene phylogenetics...)
 - `scripts/`: supplementary scripts used in this project.
 - `data/`: the reference genome and genome annotations used in the project. Any file not included in this repository that is needed for the scripts below can in principle be copied from the folder of the same name in our recent work on comparative single-cell transcriptomics of stony corals: [github.com/sebepedroslab/oculina-coral-sc-atlas](https://github.com/sebepedroslab/oculina-coral-sc-atlas/) ([link to the `data/` subdirectory](https://github.com/sebepedroslab/oculina-coral-sc-atlas/tree/master/data)).
 
@@ -212,8 +216,79 @@ Rscript s11_gene_modules_wgcna.R
 Rscript s12_gene_modules_analysis.R  
 ```
 
+### Comparative genomic analyses
+
+#### LePin phylogenetic analysis
+
+Phylogenetic tree of *LePin*, a *Xenia* sp C-type lectin related to symbiont acquisition (from [Hu et al. 2023](https://www.nature.com/articles/s41564-023-01397-9)).
+
+```bash
+# run from results_genomic_analysis
+# from Anthozoa orthology, we know LePin it has dozens of paralogs in scleractinians:
+# OG:016114	Xesp	Xesp_002591	Xesp_002591-T1	LePin	
+mkdir -p results_gene_trees_lepin
+fgrep "OG:016114" ../data/orthology_Anthozoa/orthogroup_conservation.csv | cut -f 4 > results_gene_trees_lepin/hits.anthozoaogdb.txt
+cat ../data/orthology_Anthozoa/dataset/*fasta > data/seq_Anthozoa.fasta
+esl-sfetch --index data/seq_Anthozoa.fasta
+esl-sfetch -f data/seq_Anthozoa.fasta results_gene_trees_lepin/hits.anthozoaogdb.txt > results_gene_trees_lepin/hits.anthozoaogdb.fasta
+# align
+bash qsub_alignment.sh results_gene_trees_lepin/hits.anthozoaogdb.fasta 20
+# pfamscan domains
+cat ../data/reference/*pfamscan_archs.csv | fgrep -w -f results_gene_trees_lepin/hits.anthozoaogdb.txt - > results_gene_trees_lepin/hits.anthozoaogdb.pfamscan.csv
+```
+
+#### Whole-genome alignments
+
+Whole-genome analysis of Pocilloporidae corals using Cactus and the HAL toolkit, and PHAST for PhyloP and PhastCons calculations. To run from `results_genomic_analysis`.
+
+```bash
+source <path to CACTUS>/cactus-bin-v3.0.1/venv-cactus-v3.0.1/bin/activate
+
+# run
+cactus results_wga_Pocilloporidae/results_wga_cactus_Pocilloporidae_br results_wga_Pocilloporidae/index_cactus.Pocilloporidae_br.txt results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal  --maxCores 24
+
+# hal to MAF
+mkdir -p results_wga/results_alignments_Pocilloporidae/
+hal2maf results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal results_wga_Pocilloporidae/cactus_Pocilloporidae_br.node.root.maf
+hal2maf --refGenome Spis results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal results_wga_Pocilloporidae/cactus_Pocilloporidae_br.node.Spis.maf
+
+# Various summary results
+halStats results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal > results_wga_Pocilloporidae/cactus_Pocilloporidae_br.stats.txt
+halSummarizeMutations results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal > results_wga_Pocilloporidae/cactus_Pocilloporidae_br.stats.summary_mutations.txt
+halLodExtract results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal results_wga_Pocilloporidae/cactus_Pocilloporidae_br.subsample_100bp.hal 100
+halPctId results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal Spis > results_wga_Pocilloporidae/cactus_Pocilloporidae_br.stats.pid.Spis.txt
+
+# Extract ancestral repetitive regions, mapping from extant species of reference to ancestor, and back to reference species 
+r=Spis ; q=Pocilloporidae
+bioawk -c gff '{print $1,$4-1,$5-1}' ../data/reference/Spis.TE.all.gff3  | sed "s/;.*//" |sed "s/ID=//" > results_wga_Pocilloporidae/cactus_Pocilloporidae_br.repetitive_regions.ref_${r}.bed
+halLiftover results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal ${r} results_wga_Pocilloporidae/cactus_Pocilloporidae_br.repetitive_regions.ref_${r}.bed ${q} results_wga_Pocilloporidae/cactus_Pocilloporidae_br.repetitive_regions.ref_${q}.from_${r}.bed
+halLiftover results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal ${q} results_wga_Pocilloporidae/cactus_Pocilloporidae_br.repetitive_regions.ref_${q}.from_${r}.bed ${r} results_wga_Pocilloporidae/cactus_Pocilloporidae_br.repetitive_regions.ref_${r}.from_${q}.bed
+# get ancestral repeats of minimal lenght (100bp)
+awk '$3-$2 > 100' results_wga_Pocilloporidae/cactus_Pocilloporidae_br.repetitive_regions.ref_${r}.from_${q}.bed > results_wga_Pocilloporidae/cactus_Pocilloporidae_br.repetitive_regions.ref_${r}.from_${q}.filtered.bed
+
+# Get alignment coverage (number of alignments and number of aligned species per region)
+halCoverage results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal Spis > results_wga_Pocilloporidae/cactus_Pocilloporidae_br.coverage.ref_Spis.bed
+
+# phyloP 
+# first, train neutral model based on ancestral repeats of sufficient length
+halPhyloPTrain.py --precision HIGH --substMod SSREV --no4d results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal Spis results_wga_Pocilloporidae/cactus_Pocilloporidae_br.repetitive_regions.ref_Spis.from_Pocilloporidae.filtered.bed results_wga_Pocilloporidae/cactus_Pocilloporidae_br.phylop.model_neutral.out.mod 
+# second, train conservation model based on CDS sequences
+bioawk -c gff '$3 == "CDS" {print $1,$4-1,$5-1}' ../data/reference/Spis_long.annot.gtf | awk '$3-$2 > 100' > results_wga_Pocilloporidae/cactus_Pocilloporidae_br.cds_regions.ref_Spis.filtered.bed
+halPhyloPTrain.py --precision HIGH --substMod SSREV --no4d results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal Spis results_wga_Pocilloporidae/cactus_Pocilloporidae_br.cds_regions.ref_Spis.filtered.bed results_wga_Pocilloporidae/cactus_Pocilloporidae_br.phylop.model_conserved.out.mod 
+# then run phylop scoring
+halPhyloPMP.py results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal Spis results_wga_Pocilloporidae/cactus_Pocilloporidae_br.phylop.model_neutral.out.mod results_wga_Pocilloporidae/cactus_Pocilloporidae_br.phylop.ref_Spis.wig
 
 
+# phastCons
+# train conserved/nonconserved models from whole alignment, starting from neutral model above
+# this gives two models, *cons.mod and *noncons.mod, which are then used to score each chromosome (loop below)
+phastCons --target-coverage 0.25 --expected-length 12 --estimate-trees results_wga_Pocilloporidae/cactus_Pocilloporidae_br.phylop.model_phastcons --msa-format MAF results_wga_Pocilloporidae/cactus_Pocilloporidae_br.node.Spis.maf results_wga_Pocilloporidae/cactus_Pocilloporidae_br.phylop.model_neutral.out.mod --no-post-probs
+# run on individual chromosmes, and concatenate
+for c in $(cut -f1 ../data/reference/Spis_gDNA.fasta.fai) ; do
+hal2maf --refGenome Spis --refSequence ${c} results_wga_Pocilloporidae/cactus_Pocilloporidae_br.hal results_wga_Pocilloporidae/cactus_Pocilloporidae_br.node.Spis.chrom.${c}.maf
+phastCons --target-coverage 0.25 --expected-length 12 --msa-format MAF results_wga_Pocilloporidae/cactus_Pocilloporidae_br.node.Spis.chrom.${c}.maf results_wga_Pocilloporidae/cactus_Pocilloporidae_br.phylop.model_phastcons.cons.mod,results_wga_Pocilloporidae/cactus_Pocilloporidae_br.phylop.model_phastcons.noncons.mod | sed "s/(null)/${c}/" && rm results_wga_Pocilloporidae/cactus_Pocilloporidae_br.node.Spis.chrom.${c}.maf
+done > results_wga_Pocilloporidae/cactus_Pocilloporidae_br.phastcons.ref_Spis.twomodtrain.wig
+```
 
 ## Coda
 
