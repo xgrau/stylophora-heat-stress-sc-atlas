@@ -257,6 +257,41 @@ seu_h_d = seu_h@meta.data
 seu_h_d_f = seu_h_d [ seu_h_d$cell_type_score >= ass_thr,  ]
 ```
 
+2. Metacell clustering:
+
+```R
+# load 
+seu = readRDS("results_tsSpis_alga_positive_analysis/dat.tsSymSpi.seurat_final.rds")
+
+# run metacell
+seu_mcs_pca_list = sca_seurat_make_metacells(
+	seu_object = seu,
+	layer = "RNA",
+	cell_subset = NULL,
+	mc_prefix = "mcma",
+	run_name = "tmp",
+	tmp_dir = "mapping/scdb_mc_runs",
+	tmp_dir_rm = FALSE,
+	min_mc_size = 10,
+	gset_genes_blacklisted = ribo_genes,
+	gset_T_tot = 100,
+	gset_T_top3 = 2,
+	gset_T_szcor = -0.05,
+	gset_T_niche = 0.01,
+	cgraph_K = 100,
+	coclust_p_resamp = 0.75,
+	coclust_n_resamp = 100,
+	mc_K = 30,
+	mc_alpha = 2, 
+	verbose = FALSE
+)
+
+# save metacells
+seu_mcs_pca_v = seu_mcs_pca_list$assignments
+seu@meta.data$metacell = NA
+seu@meta.data$metacell = seu_mcs_pca_v [ rownames(seu@meta.data) ]
+```
+
 ### Comparative genomic analyses
 
 #### LePin phylogenetic analysis
