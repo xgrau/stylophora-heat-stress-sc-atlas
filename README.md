@@ -225,11 +225,11 @@ We comapred the cell transcriptomes from the alga-validated heat stress time-cou
 
 ```R
 # 1. Anchors analysis for validation and annotation. 
-# output to results_symbiont_validation/
+# output to results_tsSpis_alga_positive_validation/
 # load alga-validated dataset
 seu_h = readRDS("data/dat.tsSymSpi.alga.seurat_umis.rds")
 # reference dataset (whole-organism timecourse)
-seu_r = readRDS("results_symbiont_validation/dat.tsSpis.seurat_final.rds")
+seu_r = readRDS("results_tsSpis_alga_positive_validation/dat.tsSpis.seurat_final.rds")
 
 # normalise counts
 seu_h = Seurat::NormalizeData(seu_h)
