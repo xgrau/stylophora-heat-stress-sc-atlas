@@ -4,8 +4,9 @@
   - [What you'll find in this repository](#what-youll-find-in-this-repository)
   - [Accessing the raw expression data](#accessing-the-raw-expression-data)
   - [Analyses](#analyses)
-    - [Annotation of cell types from the new transcriptomic time-course](#annotation-of-cell-types-from-the-new-transcriptomic-time-course)
-    - [Analysis of metacells of the new transcriptomic time-course](#analysis-of-metacells-of-the-new-transcriptomic-time-course)
+    - [Annotation of cell types in the heat stress transcriptomic time-course](#annotation-of-cell-types-in-the-heat-stress-transcriptomic-time-course)
+    - [Analysis of metacells of the heat stress time-course](#analysis-of-metacells-of-the-heat-stress-time-course)
+    - [Annotation the alga-validated transcriptomic stress time-course (MARS-seq)](#annotation-the-alga-validated-transcriptomic-stress-time-course-mars-seq)
   - [Comparative genomic analyses](#comparative-genomic-analyses)
     - [LePin phylogenetic analysis](#lepin-phylogenetic-analysis)
     - [Whole-genome alignments](#whole-genome-alignments)
@@ -44,9 +45,9 @@ If you have any queries, feel free to let me know in the [Issues section](https:
 
 ### Analyses
 
-#### Annotation of cell types from the new transcriptomic time-course
+#### Annotation of cell types in the heat stress transcriptomic time-course
 
-At this step, we are working with three samples:
+At this step, we are working with three single-cell RNA-seq samples, all of them generated from whole-organism samples using 10x:
 
 - `Spis01` corresponds to our previous *Stylophora pistillata* single-transcriptomic dataset ([Levy, Grau-Bové et al. 2025](https://www.nature.com/articles/s41586-025-09623-6), link to [Github](https://github.com/sebepedroslab/oculina-coral-sc-atlas/)), which is used as reference (`Ref` in `seu$condition`) for cell type annotation, by co-clustering.
 - `Spis02` and `Spis03` are the two biological replicates used in this study, each of them containing five stress conditions (in `seu$condition`: `Spi32T00`, `Spi32T06`, `Spi32T48`, `Spi32T7d`, `Spi32Rec`, i.e. control, three stress samples, and recovery).
@@ -141,7 +142,7 @@ seu@meta.data$metacell = seu_mcs_pca_v [ rownames(seu@meta.data) ]
 
 After cross-tabulating the leiden clusters and the integrated metacells, and manually curating the cell type names, we produce the metacell annotation table ([`annot.tsSpis.mcs_curated.csv`](results_scatlas/results_tsSpis_metacell_integrate/annot.tsSpis.mcs_curated.csv)), and an integrated Seurat object ([dat.tsSpis.seurat_integrated.rds](results_scatlas/results_tsSpis_metacell_integrate/dat.tsSpis.seurat_integrated.rds)).
 
-#### Analysis of metacells of the new transcriptomic time-course
+#### Analysis of metacells of the heat stress time-course
 
 After using the reference sample `Spis01` for cell type annotation, we remove it from the UMI matrices and focus only on the transcriptomic time-course samples (`Spis02` and `Spis03`).
 
@@ -214,6 +215,46 @@ Rscript s11_gene_modules_wgcna.R
 # downstream analysis of WGNCA modules, output to results_tsSpisRco_modules and results_tsSpisRco_modules/tests
 # includes functional gene set enrichments (GO analysis, PFAM domain enrichments)
 Rscript s12_gene_modules_analysis.R  
+```
+
+#### Annotation the alga-validated transcriptomic stress time-course (MARS-seq)
+
+We comapred the cell transcriptomes from the alga-validated heat stress time-course to the annotated whole-organism time-course, to validate annotations and assign cell type labels. 
+
+1. Annotation of cell transcriptomes using `Seurat::FindTransferAnchors` and `Seurat::TransferData`:
+
+```R
+# 1. Anchors analysis for validation and annotation. 
+# output to results_symbiont_validation/
+# load alga-validated dataset
+seu_h = readRDS("data/dat.tsSymSpi.alga.seurat_umis.rds")
+# reference dataset (whole-organism timecourse)
+seu_r = readRDS("results_symbiont_validation/dat.tsSpis.seurat_final.rds")
+
+# normalise counts
+seu_h = Seurat::NormalizeData(seu_h)
+seu_r = Seurat::NormalizeData(seu_r)
+
+# find anchors
+seu_num_pcs_v = find_pca_elbow(seu_r@reductions$pca@stdev)
+seu_num_pcs = seu_num_pcs_v["First derivative"]
+seu_anchors = Seurat::FindTransferAnchors(
+	reference = seu_r,
+	query = seu_h,
+	dims = 1:seu_num_pcs,
+	reduction = "pcaproject",
+	normalization.method = "LogNormalize",
+	n.trees = 100,
+	reference.reduction = "pca")
+
+# transfer data
+seu_h_transfer_ct = Seurat::TransferData(anchorset = seu_anchors, refdata = seu_r$cell_type, dims = 1:seu_num_pcs, n.trees = 100)
+seu_h@meta.data$cell_type = factor(seu_h_transfer_ct$predicted.id, levels = levels(seu_r$cell_type))
+seu_h@meta.data$cell_type_score = seu_h_transfer_ct$prediction.score.max
+
+# filter
+seu_h_d = seu_h@meta.data
+seu_h_d_f = seu_h_d [ seu_h_d$cell_type_score >= ass_thr,  ]
 ```
 
 ### Comparative genomic analyses
