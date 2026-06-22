@@ -195,7 +195,7 @@ mv ${bonsai_folder}/config_results_${s}_all.yaml results_bonsai_trees/results_${
 mpiexec -n 20 python3 ${bonsai_folder}/bonsai/bonsai_main.py --config_filepath $(realpath .)/results_bonsai_trees/results_${s}_all/config_results_${s}_all.yaml --step all
 
 # 3. Process and paint trees:
-Rscript s201_bonsai_process_tree_2026-03-05.R
+Rscript s03_bonsai_analyse_tree.R
 ```
 
 4. We will also create a second set of metacells using cells from the same condition, that will be used only to delineate modules of co-expressed genes with `WGCNA`.
