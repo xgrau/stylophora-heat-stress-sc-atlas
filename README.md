@@ -171,12 +171,34 @@ Rscript s01_metacell_analysis_post_integration.R # output goes to results_scatla
 2. Differential gene expression analysis for the cell types defined above.
 
 ```bash
-# performes DE analysis using Seurat::FindMarkers on various cell populations (individual cell types and cell type groupings)
+# performs DE analysis using Seurat::FindMarkers on various cell populations (individual cell types and cell type groupings)
 # results go to results_tsSpis_pairwise_DE
 Rscript s02_DE_pairwise.R
 ```
 
-3. We will also create a second set of metacells using cells from the same condition, that will be used only to delineate modules of co-expressed genes with `WGCNA`.
+3. We will create a hierarchical tree of metacells using `BONSAI` and `Sanity`:
+
+```bash
+# 1. Run Sanity normalisation:
+# results_bonsai_trees/mat.tsSpis.counts.tsv is a matrix with metacell-level gene UMI counts
+conda activate bonsai
+mkdir -p results_bonsai_trees/sanity_tsSpis_all
+Sanity -e 1 -n 20 -f results_bonsai_trees/mat.tsSpis.counts.tsv -d results_bonsai_trees/sanity_tsSpis_all
+
+# 2. Run Bonsai tree search:
+bonsai_folder="bonsai_folder" # define your bonsai install folder here
+mkdir -p results_bonsai_trees/results_${s}_all
+# create config file
+python3 ${bonsai_folder}/create_config_file.py --new_yaml_path config_results_${s}_all.yaml --dataset results_${s}_all --data_folder  $(realpath .)/results_bonsai_trees/sanity_${s}_all --verbose True --results_folder $(realpath .)/results_bonsai_trees/results_${s}_all --input_is_sanity_output True --zscore_cutoff 1.0 --nnn_n_randommoves 1000 --nnn_n_randomtrees 20 --use_knn 10
+mv ${bonsai_folder}/config_results_${s}_all.yaml results_bonsai_trees/results_${s}_all/config_results_${s}_all.yaml
+# run bonsai
+mpiexec -n 20 python3 ${bonsai_folder}/bonsai/bonsai_main.py --config_filepath $(realpath .)/results_bonsai_trees/results_${s}_all/config_results_${s}_all.yaml --step all
+
+# 3. Process and paint trees:
+Rscript s201_bonsai_process_tree_2026-03-05.R
+```
+
+4. We will also create a second set of metacells using cells from the same condition, that will be used only to delineate modules of co-expressed genes with `WGCNA`.
 
 ```bash
  # defines new metacell set, output to results_tsSpisRco_metacell_analysis
@@ -189,6 +211,9 @@ Rscript s11_gene_modules_wgcna.R
 # includes functional gene set enrichments (GO analysis, PFAM domain enrichments)
 Rscript s12_gene_modules_analysis.R  
 ```
+
+
+
 
 ## Coda
 
