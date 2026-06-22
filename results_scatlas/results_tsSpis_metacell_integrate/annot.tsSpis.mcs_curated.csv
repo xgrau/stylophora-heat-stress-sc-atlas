@@ -1,0 +1,497 @@
+cluster	cell_type	color	broad_cell_type	cluster_class	cell_type_string	cell_type_from_top_leiden	condition_top	condition_string	leiden_top	leiden_color
+mc0034	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0037	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.96	gastrodermis	Ref	Ref(0.98)	lc001	#A943A9
+mc0030	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.95;gastrodermis_muscle|0.05	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0014	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.85;gastrodermis_like_2|0.11	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0028	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.97	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0006	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.96	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0032	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.73;gastrodermis_muscle|0.23	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0025	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.95	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0022	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.93	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0035	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.81;gastrodermis_muscle|0.17	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0031	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.95;gastrodermis_muscle|0.05	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0029	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0024	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc001	#A943A9
+mc0136	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32Rec	Spi32Rec(1.00)	lc001	#A943A9
+mc0144	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32Rec	Spi32Rec(0.99)	lc001	#A943A9
+mc0143	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T06	Spi32T06(0.95)	lc001	#A943A9
+mc0145	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32Rec	Spi32Rec(0.94)	lc001	#A943A9
+mc0142	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.90); Spi32Rec(0.06)	lc001	#A943A9
+mc0140	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.96)	lc001	#A943A9
+mc0139	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.98)	lc001	#A943A9
+mc0141	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.88); Spi32Rec(0.06)	lc001	#A943A9
+mc0147	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.96)	lc001	#A943A9
+mc0137	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.89); Spi32Rec(0.11)	lc001	#A943A9
+mc0060	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.97	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0062	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0063	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.96	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0061	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.94;gastrodermis_muscle|0.06	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0080	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.66;gastrodermis_muscle|0.30	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0077	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.89;gastrodermis_muscle|0.08	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0059	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0068	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.93;gastrodermis_muscle|0.07	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0078	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.81;gastrodermis_muscle|0.12;gastrodermis_like_2|0.07	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0064	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.98	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0054	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.94	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0076	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.78;gastrodermis_muscle|0.22	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0055	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.93;gastrodermis_muscle|0.07	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0053	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.98	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0056	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.97	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0058	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.93;gastrodermis_muscle|0.07	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0081	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.79;gastrodermis_muscle|0.15;gastrodermis_like_2|0.06	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0048	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.89;gastrodermis_muscle|0.11	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0057	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.96	gastrodermis	Ref	Ref(1.00)	lc005	#F04671
+mc0110	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32Rec	Spi32Rec(1.00)	lc005	#F04671
+mc0005	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.92	gastrodermis	Ref	Ref(1.00)	lc006	#FF4A65
+mc0003	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.80	gastrodermis	Ref	Ref(1.00)	lc006	#FF4A65
+mc0158	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.93)	lc006	#FF4A65
+mc0349	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.96)	lc006	#FF4A65
+mc0352	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.98)	lc006	#FF4A65
+mc0153	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.99)	lc006	#FF4A65
+mc0156	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.82); Spi32T00(0.09); Spi32T48(0.07)	lc006	#FF4A65
+mc0155	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.82); Spi32T7d(0.15)	lc006	#FF4A65
+mc0355	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(1.00)	lc006	#FF4A65
+mc0351	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.95)	lc006	#FF4A65
+mc0348	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.97)	lc006	#FF4A65
+mc0350	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.86); Spi32T00(0.05); Spi32T48(0.05)	lc006	#FF4A65
+mc0157	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.94); Spi32T48(0.06)	lc006	#FF4A65
+mc0347	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.95)	lc006	#FF4A65
+mc0353	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.95)	lc006	#FF4A65
+mc0154	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.80); Spi32T7d(0.15)	lc006	#FF4A65
+mc0354	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.91); Spi32T48(0.09)	lc006	#FF4A65
+mc0073	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.95	gastrodermis	Ref	Ref(1.00)	lc016	#FFC475
+mc0070	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.82;gastrodermis_like_2|0.14	gastrodermis	Ref	Ref(1.00)	lc016	#FFC475
+mc0079	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.91;gastrodermis_like_2|0.07	gastrodermis	Ref	Ref(1.00)	lc016	#FFC475
+mc0071	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.87;gastrodermis_like_2|0.13	gastrodermis	Ref	Ref(1.00)	lc016	#FFC475
+mc0074	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.93	gastrodermis	Ref	Ref(1.00)	lc016	#FFC475
+mc0072	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.80;gastrodermis_muscle|0.14;gastrodermis_like_2|0.06	gastrodermis	Ref	Ref(1.00)	lc016	#FFC475
+mc0075	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.90;gastrodermis_muscle|0.07	gastrodermis	Ref	Ref(1.00)	lc016	#FFC475
+mc0108	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32Rec	Spi32Rec(0.96)	lc016	#FFC475
+mc0106	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32Rec	Spi32Rec(1.00)	lc016	#FFC475
+mc0105	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32Rec	Spi32Rec(1.00)	lc016	#FFC475
+mc0013	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc017	#FFCE7B
+mc0016	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc017	#FFCE7B
+mc0015	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.94;gastrodermis_like_2|0.06	gastrodermis	Ref	Ref(1.00)	lc017	#FFCE7B
+mc0018	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.99	gastrodermis	Ref	Ref(1.00)	lc017	#FFCE7B
+mc0019	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.99	gastrodermis	Ref	Ref(1.00)	lc017	#FFCE7B
+mc0138	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.68); Spi32T06(0.12); Spi32T7d(0.12); Spi32T00(0.07)	lc017	#FFCE7B
+mc0134	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.96)	lc017	#FFCE7B
+mc0135	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32Rec	Spi32Rec(0.94); Spi32T00(0.06)	lc017	#FFCE7B
+mc0152	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.36); Spi32T7d(0.36); Spi32T48(0.18); Spi32Rec(0.09)	lc017	#FFCE7B
+mc0100	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.99)	lc018	#FFD783
+mc0115	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.94)	lc018	#FFD783
+mc0095	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.96)	lc018	#FFD783
+mc0116	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.98)	lc018	#FFD783
+mc0097	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.93)	lc018	#FFD783
+mc0099	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(1.00)	lc018	#FFD783
+mc0098	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.94)	lc018	#FFD783
+mc0126	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis_muscle|1.00	gastrodermis	Spi32T00	Spi32T00(0.92)	lc020	#FFEA97
+mc0130	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.95)	lc020	#FFEA97
+mc0122	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(1.00)	lc020	#FFEA97
+mc0129	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.96)	lc020	#FFEA97
+mc0123	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.98)	lc020	#FFEA97
+mc0128	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.89); Spi32Rec(0.08)	lc020	#FFEA97
+mc0121	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.97)	lc020	#FFEA97
+mc0017	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc026	#5EF987
+mc0012	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.86;gastrodermis_like_2|0.14	gastrodermis	Ref	Ref(1.00)	lc026	#5EF987
+mc0067	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.97	gastrodermis	Ref	Ref(1.00)	lc026	#5EF987
+mc0066	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.96	gastrodermis	Ref	Ref(1.00)	lc026	#5EF987
+mc0011	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc026	#5EF987
+mc0065	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.97	gastrodermis	Ref	Ref(0.97)	lc026	#5EF987
+mc0010	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.60;gastrodermis_like_2|0.26;gastrodermis_muscle|0.10	gastrodermis	Ref	Ref(1.00)	lc026	#5EF987
+mc0131	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32Rec	Spi32Rec(0.97)	lc026	#5EF987
+mc0132	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.75); Spi32Rec(0.21)	lc026	#5EF987
+mc0107	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.95)	lc026	#5EF987
+mc0127	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(1.00)	lc026	#5EF987
+mc0150	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.97)	lc028	#2DF880
+mc0148	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.94)	lc028	#2DF880
+mc0149	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(1.00)	lc028	#2DF880
+mc0133	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.87); Spi32T7d(0.06)	lc028	#2DF880
+mc0165	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.96)	lc028	#2DF880
+mc0151	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.98)	lc028	#2DF880
+mc0118	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.94)	lc028	#2DF880
+mc0146	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.94)	lc028	#2DF880
+mc0052	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.84;gastrodermis_muscle|0.16	gastrodermis	Ref	Ref(1.00)	lc038	#3CA589
+mc0109	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32Rec	Spi32Rec(1.00)	lc038	#3CA589
+mc0084	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T06	Spi32T06(0.85); Spi32T7d(0.07)	lc038	#3CA589
+mc0114	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.99)	lc038	#3CA589
+mc0119	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(1.00)	lc038	#3CA589
+mc0113	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T06	Spi32T06(1.00)	lc038	#3CA589
+mc0033	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.93;gastrodermis_muscle|0.07	gastrodermis	Ref	Ref(1.00)	lc040	#3DBACF
+mc0021	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.92;gastrodermis_like_2|0.06	gastrodermis	Ref	Ref(1.00)	lc040	#3DBACF
+mc0023	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.97	gastrodermis	Ref	Ref(1.00)	lc040	#3DBACF
+mc0036	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.89;gastrodermis_muscle|0.11	gastrodermis	Ref	Ref(1.00)	lc040	#3DBACF
+mc0027	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc040	#3DBACF
+mc0026	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc040	#3DBACF
+mc0020	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.93	gastrodermis	Ref	Ref(1.00)	lc040	#3DBACF
+mc0069	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.69;gastrodermis_like_2|0.19;gastrodermis_muscle|0.12	gastrodermis	Ref	Ref(1.00)	lc044	#7AD9FF
+mc0085	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T06	Spi32T06(1.00)	lc044	#7AD9FF
+mc0120	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.95)	lc044	#7AD9FF
+mc0112	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T06	Spi32T06(1.00)	lc044	#7AD9FF
+mc0111	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T06	Spi32T06(1.00)	lc044	#7AD9FF
+mc0046	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc052	#6B93FE
+mc0049	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.88;gastrodermis_muscle|0.12	gastrodermis	Ref	Ref(1.00)	lc052	#6B93FE
+mc0163	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.88); Spi32T06(0.10)	lc052	#6B93FE
+mc0096	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(1.00)	lc052	#6B93FE
+mc0093	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc058	#5E4CD9
+mc0091	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.38); Spi32T00(0.28); Spi32T06(0.17); Spi32T48(0.10); Spi32Rec(0.07)	lc058	#5E4CD9
+mc0094	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.61); Spi32Rec(0.17); Spi32T06(0.15)	lc058	#5E4CD9
+mc0092	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.25); Spi32T06(0.24); Spi32Rec(0.24); Spi32T48(0.16); Spi32T7d(0.12)	lc058	#5E4CD9
+mc0044	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|1.00	gastrodermis	Ref	Ref(1.00)	lc062	#A84BEA
+mc0164	gastrodermis	wheat1	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.42); Spi32Rec(0.29); Spi32T06(0.23); Spi32T7d(0.05)	lc062	#A84BEA
+mc0004	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis|0.74;gastrodermis_muscle|0.26	digestive_filaments	Ref	Ref(1.00)	lc048	#A8F3FF
+mc0050	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis_muscle|0.76;gastrodermis|0.20	digestive_filaments	Ref	Ref(1.00)	lc048	#A8F3FF
+mc0169	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis_muscle|1.00	digestive_filaments	Spi32Rec	Spi32Rec(0.62); Spi32T00(0.27); Spi32T06(0.07)	lc048	#A8F3FF
+mc0167	gastrodermis	wheat1	gastrodermis	metacell	gastrodermis_muscle|0.50;gastrodermis|0.25;digestive_filaments|0.25	digestive_filaments	Spi32T06	Spi32T06(0.39); Spi32Rec(0.23); Spi32T48(0.16); Spi32T00(0.14); Ref(0.06)	lc048	#A8F3FF
+mc0047	gastrodermis	wheat1	gastrodermis	metacell	digestive_filaments|0.56;gastrodermis_muscle|0.23;gastrodermis|0.21	digestive_filaments	Ref	Ref(1.00)	lc048	#A8F3FF
+mc0168	gastrodermis	wheat1	gastrodermis	metacell		digestive_filaments	Spi32Rec	Spi32Rec(0.67); Spi32T00(0.23); Spi32T06(0.10)	lc048	#A8F3FF
+mc0346	gastrodermis	wheat1	gastrodermis	metacell		digestive_filaments	Spi32T7d	Spi32T7d(0.73); Spi32T00(0.13); Spi32T48(0.09)	lc048	#A8F3FF
+mc0166	gastrodermis	wheat1	gastrodermis	metacell		digestive_filaments	Spi32Rec	Spi32Rec(0.33); Spi32T06(0.26); Spi32T00(0.23); Spi32T7d(0.12); Spi32T48(0.07)	lc048	#A8F3FF
+mc0045	gastrodermis_like_1	wheat2	gastrodermis	metacell	gastrodermis|0.98	gastrodermis	Ref	Ref(1.00)	lc051	#7AB1FF
+mc0161	gastrodermis_like_1	wheat2	gastrodermis	metacell		gastrodermis	Spi32T00	Spi32T00(0.75); Spi32Rec(0.16); Spi32T7d(0.06)	lc051	#7AB1FF
+mc0160	gastrodermis_like_1	wheat2	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.90); Spi32T7d(0.07)	lc051	#7AB1FF
+mc0162	gastrodermis_like_1	wheat2	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.79); Spi32T06(0.12); Spi32T7d(0.07)	lc051	#7AB1FF
+mc0159	gastrodermis_like_1	wheat2	gastrodermis	metacell		gastrodermis	Spi32T48	Spi32T48(0.57); Spi32T06(0.39)	lc051	#7AB1FF
+mc0038	gastrodermis_muscle	burlywood4	gastrodermis	metacell	gastrodermis_muscle|0.91;gastrodermis|0.09	gastrodermis_muscle	Ref	Ref(1.00)	lc010	#FF806C
+mc0042	gastrodermis_muscle	burlywood4	gastrodermis	metacell	gastrodermis_muscle|0.83;gastrodermis|0.12	gastrodermis_muscle	Ref	Ref(1.00)	lc010	#FF806C
+mc0041	gastrodermis_muscle	burlywood4	gastrodermis	metacell	gastrodermis_muscle|0.82;gastrodermis|0.18	gastrodermis_muscle	Ref	Ref(1.00)	lc010	#FF806C
+mc0040	gastrodermis_muscle	burlywood4	gastrodermis	metacell	gastrodermis_muscle|0.83;gastrodermis|0.17	gastrodermis_muscle	Ref	Ref(1.00)	lc010	#FF806C
+mc0043	gastrodermis_muscle	burlywood4	gastrodermis	metacell	gastrodermis_muscle|0.95	gastrodermis_muscle	Ref	Ref(1.00)	lc010	#FF806C
+mc0051	gastrodermis_muscle	burlywood4	gastrodermis	metacell	gastrodermis_muscle|0.58;gastrodermis|0.42	gastrodermis_muscle	Ref	Ref(1.00)	lc010	#FF806C
+mc0039	gastrodermis_muscle	burlywood4	gastrodermis	metacell	gastrodermis_muscle|0.77;gastrodermis|0.23	gastrodermis_muscle	Ref	Ref(1.00)	lc010	#FF806C
+mc0170	gastrodermis_muscle	burlywood4	gastrodermis	metacell		gastrodermis_muscle	Spi32T48	Spi32T48(0.47); Spi32T00(0.20); Spi32Rec(0.20); Spi32T7d(0.12)	lc010	#FF806C
+mc0125	gastrodermis_muscle	burlywood4	gastrodermis	metacell		gastrodermis_muscle	Spi32T00	Spi32T00(0.89); Spi32Rec(0.11)	lc010	#FF806C
+mc0103	gastrodermis_muscle	burlywood4	gastrodermis	metacell		gastrodermis_muscle	Spi32Rec	Spi32Rec(1.00)	lc010	#FF806C
+mc0124	gastrodermis_muscle	burlywood4	gastrodermis	metacell		gastrodermis_muscle	Spi32T00	Spi32T00(0.95)	lc010	#FF806C
+mc0104	gastrodermis_muscle	burlywood4	gastrodermis	metacell		gastrodermis_muscle	Spi32T06	Spi32T06(0.98)	lc010	#FF806C
+mc0117	gastrodermis_muscle	burlywood4	gastrodermis	metacell		gastrodermis_muscle	Spi32T06	Spi32T06(0.55); Spi32T48(0.43)	lc010	#FF806C
+mc0102	gastrodermis_muscle	burlywood4	gastrodermis	metacell		gastrodermis_muscle	Spi32T48	Spi32T48(1.00)	lc010	#FF806C
+mc0101	gastrodermis_muscle	burlywood4	gastrodermis	metacell		gastrodermis_muscle	Spi32T48	Spi32T48(0.93)	lc010	#FF806C
+mc0308	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|1.00	gastrodermis_alga_hosting	Ref	Ref(1.00)	lc022	#ECF990
+mc0309	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|0.99	gastrodermis_alga_hosting	Ref	Ref(0.98)	lc022	#ECF990
+mc0305	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|1.00	gastrodermis_alga_hosting	Ref	Ref(1.00)	lc022	#ECF990
+mc0303	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|1.00	gastrodermis_alga_hosting	Ref	Ref(1.00)	lc022	#ECF990
+mc0302	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|1.00	gastrodermis_alga_hosting	Ref	Ref(1.00)	lc022	#ECF990
+mc0310	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|1.00	gastrodermis_alga_hosting	Ref	Ref(1.00)	lc022	#ECF990
+mc0307	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|1.00	gastrodermis_alga_hosting	Ref	Ref(1.00)	lc022	#ECF990
+mc0304	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|1.00	gastrodermis_alga_hosting	Ref	Ref(1.00)	lc022	#ECF990
+mc0319	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell		gastrodermis_alga_hosting	Spi32T06	Spi32T06(0.93)	lc022	#ECF990
+mc0314	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell		gastrodermis_alga_hosting	Spi32T7d	Spi32T7d(0.90); Spi32T48(0.10)	lc022	#ECF990
+mc0301	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|0.95	gastrodermis_alga_hosting	Ref	Ref(1.00)	lc025	#81F989
+mc0321	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|0.93	gastrodermis_alga_hosting	Ref	Ref(0.42); Spi32T00(0.36); Spi32T06(0.08); Spi32T48(0.07); Spi32T7d(0.07)	lc025	#81F989
+mc0322	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|1.00	gastrodermis_alga_hosting	Spi32T06	Spi32T06(0.27); Spi32T48(0.24); Spi32T7d(0.24); Spi32T00(0.20)	lc025	#81F989
+mc0312	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell		gastrodermis_alga_hosting	Spi32T7d	Spi32T7d(0.88); Spi32T48(0.10)	lc025	#81F989
+mc0318	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell		gastrodermis_alga_hosting	Spi32T06	Spi32T06(0.56); Spi32T7d(0.24); Spi32T00(0.15)	lc025	#81F989
+mc0313	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell		gastrodermis_alga_hosting	Spi32T7d	Spi32T7d(0.85); Spi32T48(0.12)	lc025	#81F989
+mc0311	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell		gastrodermis_alga_hosting	Spi32T7d	Spi32T7d(0.98)	lc025	#81F989
+mc0306	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|1.00	gastrodermis_alga_hosting	Ref	Ref(1.00)	lc049	#A3ECFF
+mc0317	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell	gastrodermis_alga_hosting|1.00	gastrodermis_alga_hosting	Spi32T48	Spi32T48(0.33); Spi32T00(0.20); Spi32T06(0.20); Spi32Rec(0.11); Ref(0.09)	lc049	#A3ECFF
+mc0315	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis	metacell		gastrodermis_alga_hosting	Spi32T00	Spi32T00(0.89); Spi32T7d(0.07)	lc049	#A3ECFF
+mc0320	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis		gastrodermis_alga_hosting	Spi32T48	Spi32T48(0.80); Spi32T06(0.11); Spi32T7d(0.07)	lc049	#A3ECFF	
+mc0316	gastrodermis_alga_hosting	darkolivegreen3	gastrodermis		gastrodermis_alga_hosting	Spi32Rec	Spi32Rec(0.66); Spi32T00(0.30)	lc049	#A3ECFF	
+mc0409	digestive_filaments	pink3	digestive_filaments	metacell	digestive_filaments|0.95	digestive_filaments	Ref	Ref(0.98)	lc003	#CE438E
+mc0408	digestive_filaments	pink3	digestive_filaments	metacell	digestive_filaments|0.86	digestive_filaments	Ref	Ref(1.00)	lc003	#CE438E
+mc0386	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32Rec	Spi32Rec(0.84); Spi32T00(0.07); Spi32T06(0.06)	lc003	#CE438E
+mc0381	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32T06	Spi32T06(0.79); Spi32Rec(0.13)	lc003	#CE438E
+mc0384	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32Rec	Spi32Rec(0.82); Spi32T00(0.16)	lc003	#CE438E
+mc0382	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32Rec	Spi32Rec(0.87); Spi32T00(0.08)	lc003	#CE438E
+mc0390	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32Rec	Spi32Rec(0.38); Spi32T06(0.28); Spi32T00(0.25); Spi32T48(0.10)	lc003	#CE438E
+mc0383	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32Rec	Spi32Rec(0.73); Spi32T00(0.14); Spi32T06(0.06); Spi32T48(0.06)	lc003	#CE438E
+mc0387	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32T00	Spi32T00(0.53); Spi32Rec(0.44)	lc003	#CE438E
+mc0385	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32Rec	Spi32Rec(0.88); Spi32T00(0.10)	lc003	#CE438E
+mc0391	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32T48	Spi32T48(0.61); Spi32Rec(0.19); Spi32T7d(0.12); Spi32T06(0.08)	lc003	#CE438E
+mc0389	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32Rec	Spi32Rec(0.87); Spi32T00(0.11)	lc003	#CE438E
+mc0380	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32Rec	Spi32Rec(0.93)	lc003	#CE438E
+mc0388	digestive_filaments	pink3	digestive_filaments	metacell		digestive_filaments	Spi32Rec	Spi32Rec(0.64); Spi32T00(0.28)	lc003	#CE438E
+mc0187	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc004	#DF447F
+mc0189	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(0.99)	lc004	#DF447F
+mc0186	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc004	#DF447F
+mc0185	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(0.99)	lc004	#DF447F
+mc0197	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc004	#DF447F
+mc0188	epidermis	cadetblue2	epidermis	metacell	epidermis|0.97	epidermis	Ref	Ref(0.99)	lc004	#DF447F
+mc0213	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T7d	Spi32T7d(0.92)	lc004	#DF447F
+mc0263	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.93); Spi32T48(0.05)	lc004	#DF447F
+mc0262	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.97)	lc004	#DF447F
+mc0251	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.99)	lc004	#DF447F
+mc0222	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T7d	Spi32T7d(1.00)	lc004	#DF447F
+mc0261	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.99)	lc004	#DF447F
+mc0250	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(1.00)	lc004	#DF447F
+mc0252	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.96)	lc004	#DF447F
+mc0256	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.78); Spi32T06(0.11); Spi32T48(0.07)	lc004	#DF447F
+mc0194	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc007	#FF5F67
+mc0195	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(0.99)	lc007	#FF5F67
+mc0201	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc007	#FF5F67
+mc0220	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.90); Spi32Rec(0.06)	lc007	#FF5F67
+mc0215	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T7d	Spi32T7d(0.90); Spi32T48(0.08)	lc007	#FF5F67
+mc0228	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.98)	lc007	#FF5F67
+mc0219	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.96)	lc007	#FF5F67
+mc0223	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.98)	lc007	#FF5F67
+mc0225	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.94); Spi32T7d(0.06)	lc007	#FF5F67
+mc0218	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T7d	Spi32T7d(0.98)	lc007	#FF5F67
+mc0221	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.95)	lc007	#FF5F67
+mc0227	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.97)	lc007	#FF5F67
+mc0224	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.95)	lc007	#FF5F67
+mc0217	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T7d	Spi32T7d(1.00)	lc007	#FF5F67
+mc0193	epidermis	cadetblue2	epidermis	metacell	digestive_filaments|0.52;epidermis|0.48	epidermis	Ref	Ref(1.00)	lc008	#FF6F6D
+mc0174	epidermis	cadetblue2	epidermis	metacell	epidermis|0.86;digestive_filaments|0.10	epidermis	Ref	Ref(1.00)	lc008	#FF6F6D
+mc0176	epidermis	cadetblue2	epidermis	metacell	epidermis|0.91;digestive_filaments|0.09	epidermis	Ref	Ref(1.00)	lc008	#FF6F6D
+mc0178	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc008	#FF6F6D
+mc0190	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc008	#FF6F6D
+mc0172	epidermis	cadetblue2	epidermis	metacell	epidermis|0.98	epidermis	Ref	Ref(0.96)	lc008	#FF6F6D
+mc0182	epidermis	cadetblue2	epidermis	metacell	epidermis|0.97	epidermis	Ref	Ref(1.00)	lc008	#FF6F6D
+mc0180	epidermis	cadetblue2	epidermis	metacell	epidermis|0.94	epidermis	Ref	Ref(1.00)	lc008	#FF6F6D
+mc0173	epidermis	cadetblue2	epidermis	metacell	epidermis|0.95;digestive_filaments|0.05	epidermis	Ref	Ref(1.00)	lc008	#FF6F6D
+mc0175	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc008	#FF6F6D
+mc0291	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(1.00)	lc008	#FF6F6D
+mc0299	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.93)	lc008	#FF6F6D
+mc0296	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.96)	lc008	#FF6F6D
+mc0294	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.99)	lc008	#FF6F6D
+mc0295	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.99)	lc008	#FF6F6D
+mc0293	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(1.00)	lc008	#FF6F6D
+mc0254	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(1.00)	lc008	#FF6F6D
+mc0177	epidermis	cadetblue2	epidermis	metacell	epidermis|0.98	epidermis	Ref	Ref(1.00)	lc009	#FF776C
+mc0179	epidermis	cadetblue2	epidermis	metacell	epidermis|0.93	epidermis	Ref	Ref(1.00)	lc009	#FF776C
+mc0183	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc009	#FF776C
+mc0184	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc009	#FF776C
+mc0237	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T7d	Spi32T7d(0.94)	lc009	#FF776C
+mc0226	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(1.00)	lc009	#FF776C
+mc0236	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.97)	lc009	#FF776C
+mc0235	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.98)	lc009	#FF776C
+mc0300	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.88); Spi32T48(0.07)	lc009	#FF776C
+mc0271	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(1.00)	lc009	#FF776C
+mc0234	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.98)	lc009	#FF776C
+mc0233	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.98)	lc009	#FF776C
+mc0401	epidermis	cadetblue2	epidermis	metacell	epidermis|0.97	epidermis	Ref	Ref(0.99)	lc014	#FFAF6F
+mc0400	epidermis	cadetblue2	epidermis	metacell	epidermis|0.98	epidermis	Ref	Ref(0.94)	lc014	#FFAF6F
+mc0191	epidermis	cadetblue2	epidermis	metacell	epidermis|0.94;gastrodermis_like_2|0.06	epidermis	Ref	Ref(0.99)	lc014	#FFAF6F
+mc0239	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.90); Spi32T00(0.10)	lc014	#FFAF6F
+mc0395	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.97)	lc014	#FFAF6F
+mc0396	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.65); Spi32T00(0.26); Spi32T06(0.07)	lc014	#FFAF6F
+mc0249	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.98)	lc014	#FFAF6F
+mc0242	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.97)	lc014	#FFAF6F
+mc0394	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.98)	lc014	#FFAF6F
+mc0393	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.99)	lc014	#FFAF6F
+mc0241	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(1.00)	lc014	#FFAF6F
+mc0171	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc019	#FFE18C
+mc0290	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(0.99)	lc019	#FFE18C
+mc0287	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(1.00)	lc019	#FFE18C
+mc0288	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(0.99)	lc019	#FFE18C
+mc0289	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(0.95)	lc019	#FFE18C
+mc0298	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(1.00)	lc019	#FFE18C
+mc0286	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(1.00)	lc019	#FFE18C
+mc0285	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(0.85); Spi32Rec(0.15)	lc019	#FFE18C
+mc0297	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(1.00)	lc019	#FFE18C
+mc0196	epidermis	cadetblue2	epidermis	metacell	epidermis|0.89;digestive_filaments|0.11	epidermis	Ref	Ref(0.94)	lc023	#C8F98F
+mc0192	epidermis	cadetblue2	epidermis	metacell	epidermis|0.99	epidermis	Ref	Ref(1.00)	lc023	#C8F98F
+mc0248	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.77); Spi32T48(0.21)	lc023	#C8F98F
+mc0240	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.99)	lc023	#C8F98F
+mc0392	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32Rec	Spi32Rec(0.33); Spi32T00(0.27); Spi32T48(0.21); Spi32T7d(0.15)	lc023	#C8F98F
+mc0244	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.95)	lc023	#C8F98F
+mc0247	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.97)	lc023	#C8F98F
+mc0277	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(1.00)	lc023	#C8F98F
+mc0276	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(1.00)	lc023	#C8F98F
+mc0210	epidermis	cadetblue2	epidermis	metacell	epidermis|0.98	epidermis	Ref	Ref(1.00)	lc030	#34D968
+mc0202	epidermis	cadetblue2	epidermis	metacell	epidermis|0.93;digestive_filaments|0.07	epidermis	Ref	Ref(0.71); Spi32T00(0.22)	lc030	#34D968
+mc0205	epidermis	cadetblue2	epidermis	metacell	epidermis|0.88;digestive_filaments|0.07	epidermis	Ref	Ref(1.00)	lc030	#34D968
+mc0204	epidermis	cadetblue2	epidermis	metacell	epidermis|0.91;digestive_filaments|0.06	epidermis	Ref	Ref(1.00)	lc030	#34D968
+mc0211	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc030	#34D968
+mc0206	epidermis	cadetblue2	epidermis	metacell	epidermis|0.88;digestive_filaments|0.12	epidermis	Ref	Ref(1.00)	lc030	#34D968
+mc0231	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.97)	lc030	#34D968
+mc0232	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.98)	lc030	#34D968
+mc0229	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.90); Spi32Rec(0.07)	lc030	#34D968
+mc0230	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T00	Spi32T00(0.97)	lc030	#34D968
+mc0253	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(0.93); Spi32Rec(0.07)	lc031	#36C95C
+mc0292	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(0.96)	lc031	#36C95C
+mc0259	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(0.99)	lc031	#36C95C
+mc0258	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(1.00)	lc031	#36C95C
+mc0260	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(0.97)	lc031	#36C95C
+mc0257	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(0.65); Spi32Rec(0.22); Spi32T06(0.07)	lc031	#36C95C
+mc0209	epidermis	cadetblue2	epidermis	metacell	epidermis|0.99	epidermis	Ref	Ref(1.00)	lc043	#73D2FF
+mc0208	epidermis	cadetblue2	epidermis	metacell	epidermis|0.98	epidermis	Ref	Ref(1.00)	lc043	#73D2FF
+mc0203	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(0.90); Spi32T00(0.10)	lc043	#73D2FF
+mc0212	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc043	#73D2FF
+mc0207	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Ref	Ref(1.00)	lc043	#73D2FF
+mc0280	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.98)	lc045	#81DFFF
+mc0255	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.98)	lc045	#81DFFF
+mc0245	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.98)	lc045	#81DFFF
+mc0246	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(1.00)	lc045	#81DFFF
+mc0274	epidermis	cadetblue2	epidermis	metacell		NA	Spi32T06	Spi32T06(1.00)	lc033	#39A646
+mc0268	epidermis	cadetblue2	epidermis	metacell		NA	Spi32T06	Spi32T06(0.98)	lc033	#39A646
+mc0278	epidermis	cadetblue2	epidermis	metacell		NA	Spi32T06	Spi32T06(1.00)	lc033	#39A646
+mc0282	epidermis	cadetblue2	epidermis	metacell		NA	Spi32T06	Spi32T06(0.98)	lc033	#39A646
+mc0284	epidermis	cadetblue2	epidermis	metacell		NA	Spi32T06	Spi32T06(0.98)	lc033	#39A646
+mc0273	epidermis	cadetblue2	epidermis	metacell		NA	Spi32T06	Spi32T06(0.99)	lc033	#39A646
+mc0279	epidermis	cadetblue2	epidermis	metacell		NA	Spi32T06	Spi32T06(1.00)	lc033	#39A646
+mc0272	epidermis	cadetblue2	epidermis	metacell		NA	Spi32T06	Spi32T06(1.00)	lc033	#39A646
+mc0265	epidermis	cadetblue2	epidermis	metacell		NA	Spi32T06	Spi32T06(0.99)	lc033	#39A646
+mc0275	epidermis	cadetblue2	epidermis	metacell		NA	Spi32T06	Spi32T06(0.96)	lc033	#39A646
+mc0238	epidermis	cadetblue2	epidermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.93)	lc057	#544CD4
+mc0214	epidermis	cadetblue2	epidermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.89); Spi32Rec(0.07)	lc057	#544CD4
+mc0281	epidermis	cadetblue2	epidermis	metacell		gastrodermis	Spi32T06	Spi32T06(0.64); Spi32T48(0.18); Spi32T7d(0.09); Spi32Rec(0.06)	lc057	#544CD4
+mc0216	epidermis	cadetblue2	epidermis	metacell		gastrodermis	Spi32T7d	Spi32T7d(0.96)	lc057	#544CD4
+mc0398	epidermis	cadetblue2	epidermis	metacell	epidermis|1.00	epidermis	Spi32T06	Spi32T06(0.61); Spi32T00(0.13); Spi32Rec(0.13); Spi32T7d(0.06)	lc056	#4E4CD1
+mc0403	epidermis	cadetblue2	epidermis	metacell	epidermis|0.67;gastrodermis_like_2|0.33	epidermis	Spi32T06	Spi32T06(0.42); Spi32T00(0.15); Spi32T7d(0.12); Spi32Rec(0.12); Ref(0.09)	lc056	#4E4CD1
+mc0399	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T06	Spi32T06(0.95)	lc056	#4E4CD1
+mc0181	epidermis	cadetblue2	epidermis	metacell	epidermis|0.96	epidermis	Ref	Ref(0.99)	lc063	#B74DEF
+mc0283	epidermis	cadetblue2	epidermis	metacell		epidermis	Spi32T48	Spi32T48(0.87); Spi32Rec(0.09)	lc063	#B74DEF
+mc0366	calicoblast	mediumpurple1	epidermis	metacell	calicoblast|1.00	calicoblast	Ref	Ref(1.00)	lc015	#FFBB70
+mc0363	calicoblast	mediumpurple1	epidermis	metacell	calicoblast|1.00	calicoblast	Ref	Ref(1.00)	lc015	#FFBB70
+mc0374	calicoblast	mediumpurple1	epidermis	metacell	calicoblast|1.00	calicoblast	Spi32T06	Spi32T06(0.43); Spi32T00(0.29); Spi32Rec(0.14); Spi32T48(0.07)	lc015	#FFBB70
+mc0364	calicoblast	mediumpurple1	epidermis	metacell	calicoblast|1.00	calicoblast	Ref	Ref(1.00)	lc015	#FFBB70
+mc0365	calicoblast	mediumpurple1	epidermis	metacell	calicoblast|1.00	calicoblast	Ref	Ref(0.99)	lc015	#FFBB70
+mc0372	calicoblast	mediumpurple1	epidermis	metacell	calicoblast|1.00	calicoblast	Spi32T06	Spi32T06(0.84); Spi32T00(0.08)	lc015	#FFBB70
+mc0323	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32T7d	Spi32T7d(0.67); Spi32T48(0.29)	lc015	#FFBB70
+mc0367	calicoblast	mediumpurple1	epidermis	metacell	calicoblast|1.00	calicoblast	Ref	Ref(0.98)	lc029	#2FEA76
+mc0368	calicoblast	mediumpurple1	epidermis	metacell	calicoblast|1.00	calicoblast	Ref	Ref(0.97)	lc029	#2FEA76
+mc0369	calicoblast	mediumpurple1	epidermis	metacell	calicoblast|1.00	calicoblast	Spi32T00	Spi32T00(0.69); Spi32Rec(0.22); Ref(0.07)	lc029	#2FEA76
+mc0370	calicoblast	mediumpurple1	epidermis	metacell	calicoblast|1.00	calicoblast	Spi32T00	Spi32T00(0.79); Spi32Rec(0.12)	lc029	#2FEA76
+mc0377	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32T06	Spi32T06(0.98)	lc029	#2FEA76
+mc0376	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32Rec	Spi32Rec(0.53); Spi32T48(0.35); Spi32T06(0.05); Spi32T7d(0.05)	lc029	#2FEA76
+mc0371	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32Rec	Spi32Rec(0.92); Spi32T00(0.05)	lc029	#2FEA76
+mc0375	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32T48	Spi32T48(0.90)	lc029	#2FEA76
+mc0373	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32T06	Spi32T06(0.79); Spi32T00(0.09)	lc029	#2FEA76
+mc0406	calicoblast	mediumpurple1	epidermis	metacell	calicoblast|0.99	calicoblast	Ref	Ref(0.98)	lc037	#3B9A67
+mc0332	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32T48	Spi32T48(0.55); Spi32T7d(0.38)	lc037	#3B9A67
+mc0341	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32T7d	Spi32T7d(1.00)	lc037	#3B9A67
+mc0333	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32T7d	Spi32T7d(0.93); Spi32T48(0.07)	lc037	#3B9A67
+mc0324	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32T7d	Spi32T7d(0.92); Spi32T48(0.08)	lc037	#3B9A67
+mc0327	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32Rec	Spi32Rec(0.45); Spi32T7d(0.34); Spi32T00(0.10); Spi32T48(0.10)	lc037	#3B9A67
+mc0326	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32T00	Spi32T00(0.69); Spi32T7d(0.27)	lc037	#3B9A67
+mc0325	calicoblast	mediumpurple1	epidermis	metacell		calicoblast	Spi32T00	Spi32T00(0.50); Spi32T7d(0.36); Spi32T48(0.14)	lc037	#3B9A67
+mc0431	neurosecretory_progenitors	slategray3	neurosecretory_progenitors	metacell	neurosecretory_progenitors|0.75;neuron_Isl|0.18	neurosecretory_progenitors	Ref	Ref(0.99)	lc046	#8DE6FF
+mc0198	neurosecretory_progenitors	slategray3	neurosecretory_progenitors	metacell	neurosecretory_progenitors|0.77;epidermis|0.16	neurosecretory_progenitors	Ref	Ref(1.00)	lc046	#8DE6FF
+mc0541	neurosecretory_progenitors	slategray3	neurosecretory_progenitors	metacell		neurosecretory_progenitors	Spi32T7d	Spi32T7d(0.39); Spi32T06(0.17); Spi32T48(0.17); Spi32T00(0.15); Spi32Rec(0.12)	lc046	#8DE6FF
+mc0264	neurosecretory_progenitors	slategray3	neurosecretory_progenitors	metacell		neurosecretory_progenitors	Spi32T48	Spi32T48(0.84); Spi32Rec(0.14)	lc046	#8DE6FF
+mc0539	neurosecretory_progenitors	slategray3	neurosecretory_progenitors	metacell		neurosecretory_progenitors	Spi32T00	Spi32T00(0.46); Spi32Rec(0.21); Spi32T06(0.17); Spi32T48(0.10); Spi32T7d(0.06)	lc046	#8DE6FF
+mc0540	neurosecretory_progenitors	slategray3	neurosecretory_progenitors	metacell	neurosecretory_progenitors|0.71;neuron_Pou4_Otp|0.14;neuron_Isl|0.14	neurosecretory_progenitors	Spi32T48	Spi32T48(0.28); Spi32T7d(0.27); Spi32T06(0.15); Spi32T00(0.13); Ref(0.10)	lc067	#E875FC
+mc0432	neurosecretory_progenitors	slategray3	neurosecretory_progenitors	metacell	neurosecretory_progenitors|0.78;gland_2|0.10	neurosecretory_progenitors	Ref	Ref(1.00)	lc067	#E875FC
+mc0419	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_1|0.95	neuron_Pou4_1	Ref	Ref(0.99)	lc021	#FFF4A4
+mc0511	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_1|0.67;cnidocyte|0.33	neuron_Pou4_1	Spi32T06	Spi32T06(0.35); Spi32T7d(0.25); Spi32Rec(0.16); Spi32T00(0.09); Ref(0.08)	lc021	#FFF4A4
+mc0424	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_1|0.41;neuron_Pou4_Gsx|0.34;neuron_Pou4_2|0.12;neuron_Isl|0.09	neuron_Pou4_1	Ref	Ref(0.73); Spi32T00(0.18)	lc021	#FFF4A4
+mc0420	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_1|0.65;gland_3|0.30	neuron_Pou4_1	Ref	Ref(1.00)	lc021	#FFF4A4
+mc0508	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_1|1.00	neuron_Pou4_1	Ref	Ref(0.44); Spi32T00(0.41); Spi32Rec(0.08)	lc021	#FFF4A4
+mc0509	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_1|1.00	neuron_Pou4_1	Spi32T00	Spi32T00(0.39); Spi32T48(0.27); Spi32T7d(0.24); Spi32Rec(0.06)	lc021	#FFF4A4
+mc0423	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_Gsx|0.80;neuron_Pou4_1|0.20	epidermis	Ref	Ref(0.74); Spi32T00(0.18); Spi32Rec(0.06)	lc043	#73D2FF
+mc0422	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_Gsx|0.45;neuron_Pou4_1|0.39;neuron_Isl|0.13	neuron_Pou4_1	Ref	Ref(0.88); Spi32T00(0.12)	lc021	#FFF4A4
+mc0421	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_Gsx|0.45;neuron_Pou4_1|0.31;neuron_Pou4_2|0.17	neuron_Pou4_1	Ref	Ref(0.95)	lc021	#FFF4A4
+mc0425	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_Gsx|0.98	neuron_Pou4_1	Ref	Ref(0.81); Spi32T00(0.08)	lc021	#FFF4A4
+mc0510	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_Gsx|0.75;neuron_Pou4_1|0.25	neuron_Pou4_1	Spi32T00	Spi32T00(0.37); Spi32T48(0.20); Spi32T06(0.17); Spi32T7d(0.13); Ref(0.07)	lc021	#FFF4A4
+mc0415	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_2|0.98	neuron_Pou4_2	Ref	Ref(0.94); Spi32T00(0.06)	lc036	#398F49
+mc0416	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_2|0.89;neuron_Pou4_1|0.07	neuron_Pou4_2	Ref	Ref(0.90); Spi32T00(0.08)	lc036	#398F49
+mc0470	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_2|0.98	neuron_Pou4_2	Ref	Ref(0.54); Spi32T00(0.18); Spi32T48(0.15); Spi32T06(0.10)	lc036	#398F49
+mc0501	neuron_Pou4	royalblue1	neuron	metacell		neuron_Pou4_2	Spi32T7d	Spi32T7d(0.32); Spi32T06(0.22); Spi32T48(0.18); Spi32Rec(0.18); Spi32T00(0.10)	lc036	#398F49
+mc0418	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_2|0.88;neuron_Pou4_1|0.06;gland_3|0.06	neuron_Pou4_2	Ref	Ref(0.97)	lc042	#70CCFF
+mc0417	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_2|0.64;gland_3|0.25;neuron_Isl|0.06	neuron_Pou4_2	Ref	Ref(0.99)	lc042	#70CCFF
+mc0521	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_2|0.67;neuron_Pou4_1|0.33	neuron_Pou4_2	Spi32Rec	Spi32Rec(0.35); Spi32T06(0.18); Spi32T00(0.15); Spi32T48(0.15); Ref(0.09)	lc042	#70CCFF
+mc0506	neuron_Pou4	royalblue1	neuron	metacell		neuron_Pou4_2	Spi32T7d	Spi32T7d(0.39); Spi32T06(0.34); Spi32T48(0.10); Spi32Rec(0.10); Spi32T00(0.07)	lc042	#70CCFF
+mc0505	neuron_Pou4	royalblue1	neuron	metacell		neuron_Pou4_2	Spi32T06	Spi32T06(0.60); Spi32Rec(0.19); Spi32T48(0.13)	lc042	#70CCFF
+mc0504	neuron_Pou4	royalblue1	neuron	metacell		neuron_Pou4_2	Spi32T7d	Spi32T7d(0.33); Spi32T48(0.22); Spi32T00(0.20); Spi32T06(0.16); Spi32Rec(0.10)	lc042	#70CCFF
+mc0507	neuron_Pou4	royalblue1	neuron	metacell		neuron_Pou4_2	Spi32T00	Spi32T00(0.37); Spi32Rec(0.35); Spi32T7d(0.15); Spi32T06(0.11)	lc042	#70CCFF
+mc0414	neuron_Pou4	royalblue1	neuron	metacell	neuron_Pou4_2|0.99	neuron_Pou4_2	Ref	Ref(0.91); Spi32T00(0.08)	lc054	#545DE8
+mc0503	neuron_Pou4	royalblue1	neuron	metacell		neuron_Pou4_2	Spi32Rec	Spi32Rec(0.28); Spi32T06(0.26); Spi32T7d(0.22); Spi32T00(0.16); Spi32T48(0.09)	lc054	#545DE8
+mc0502	neuron_Pou4	royalblue1	neuron	metacell		neuron_Pou4_2	Spi32T06	Spi32T06(0.26); Spi32T7d(0.21); Spi32T00(0.20); Spi32T48(0.20); Spi32Rec(0.14)	lc054	#545DE8
+mc0405	neuron_Pou4	royalblue1	neuron	metacell		gland_3	Spi32T48	Spi32T48(0.66); Spi32T06(0.20); Spi32T7d(0.10)	lc035	#388438
+mc0426	neuron_Pou4_Otp	royalblue3	neuron	metacell	neuron_Pou4_Otp|0.55;neuron_Isl|0.17;gland_3|0.17;neuron_Pou4_1|0.07	neuron_Pou4_Otp	Ref	Ref(0.80); Spi32T00(0.14)	lc041	#3CC5F2
+mc0475	neuron_Pou4_Otp	royalblue3	neuron	metacell	neuron_Pou4_Otp|0.98	neuron_Pou4_Otp	Ref	Ref(0.52); Spi32T7d(0.23); Spi32T00(0.09); Spi32T48(0.08); Spi32T06(0.06)	lc041	#3CC5F2
+mc0474	neuron_Pou4_Otp	royalblue3	neuron	metacell	neuron_Pou4_Otp|0.70;neuron_Isl|0.30	neuron_Pou4_Otp	Ref	Ref(0.36); Spi32T48(0.20); Spi32T06(0.19); Spi32T7d(0.12); Spi32T00(0.08)	lc041	#3CC5F2
+mc0482	neuron_Pou4_Otp	royalblue3	neuron	metacell	neuron_Pou4_Otp|0.75;neuron_Isl|0.25	neuron_Pou4_Otp	Ref	Ref(0.64); Spi32Rec(0.11); Spi32T06(0.10); Spi32T7d(0.07)	lc041	#3CC5F2
+mc0427	neuron_Pou4_Otp	royalblue3	neuron	metacell	neuron_Pou4_Otp|0.58;neuron_Isl|0.39	neuron_Pou4_Otp	Ref	Ref(0.88)	lc041	#3CC5F2
+mc0484	neuron_Pou4_Otp	royalblue3	neuron	metacell	neuron_Pou4_Otp|0.74;neuron_Isl|0.26	neuron_Pou4_Otp	Ref	Ref(0.50); Spi32T7d(0.24); Spi32T00(0.13); Spi32T48(0.11)	lc041	#3CC5F2
+mc0483	neuron_Pou4_Otp	royalblue3	neuron	metacell	neuron_Pou4_Otp|0.94;neuron_Isl|0.06	neuron_Pou4_Otp	Ref	Ref(0.38); Spi32T06(0.19); Spi32T7d(0.15); Spi32Rec(0.15); Spi32T48(0.08)	lc041	#3CC5F2
+mc0449	neuron_Atoh8	royalblue4	neuron	metacell	neuron_Atoh8|1.00	neuron_Atoh8	Ref	Ref(1.00)	lc024	#A4F98C
+mc0450	neuron_Atoh8	royalblue4	neuron	metacell	neuron_Atoh8|1.00	neuron_Atoh8	Ref	Ref(0.99)	lc024	#A4F98C
+mc0451	neuron_Atoh8	royalblue4	neuron	metacell	neuron_Atoh8|0.98	neuron_Atoh8	Ref	Ref(0.68); Spi32T48(0.09); Spi32T00(0.08); Spi32T06(0.05); Spi32Rec(0.05)	lc024	#A4F98C
+mc0445	neuron_Atoh8	royalblue4	neuron	metacell	neuron_Atoh8|1.00	neuron_Atoh8	Ref	Ref(0.94)	lc024	#A4F98C
+mc0448	neuron_Atoh8	royalblue4	neuron	metacell	neuron_Atoh8|1.00	neuron_Atoh8	Ref	Ref(1.00)	lc024	#A4F98C
+mc0447	neuron_Atoh8	royalblue4	neuron	metacell	neuron_Atoh8|1.00	neuron_Atoh8	Ref	Ref(0.98)	lc024	#A4F98C
+mc0457	neuron_Atoh8	royalblue4	neuron	metacell		neuron_Atoh8	Spi32T00	Spi32T00(0.94)	lc024	#A4F98C
+mc0460	neuron_Atoh8	royalblue4	neuron	metacell		neuron_Atoh8	Spi32T00	Spi32T00(0.78); Spi32Rec(0.11); Spi32T7d(0.06)	lc024	#A4F98C
+mc0446	neuron_Atoh8	royalblue4	neuron	metacell	neuron_Atoh8|1.00	neuron_Atoh8	Ref	Ref(1.00)	lc032	#38B751
+mc0452	neuron_Atoh8	royalblue4	neuron	metacell	neuron_Atoh8|1.00	neuron_Atoh8	Ref	Ref(0.36); Spi32T00(0.21); Spi32T48(0.19); Spi32T06(0.09); Spi32Rec(0.09)	lc032	#38B751
+mc0458	neuron_Atoh8	royalblue4	neuron	metacell		neuron_Atoh8	Spi32T7d	Spi32T7d(0.90); Spi32T48(0.06)	lc032	#38B751
+mc0455	neuron_Atoh8	royalblue4	neuron	metacell		neuron_Atoh8	Spi32T06	Spi32T06(0.55); Spi32T7d(0.20); Spi32T48(0.19)	lc032	#38B751
+mc0456	neuron_Atoh8	royalblue4	neuron	metacell		neuron_Atoh8	Spi32Rec	Spi32Rec(0.89); Spi32T00(0.11)	lc032	#38B751
+mc0461	neuron_Atoh8	royalblue4	neuron	metacell		neuron_Atoh8	Spi32T48	Spi32T48(0.55); Spi32T06(0.14); Spi32Rec(0.12); Spi32T00(0.09); Spi32T7d(0.09)	lc032	#38B751
+mc0462	neuron_Atoh8	royalblue4	neuron	metacell		neuron_Atoh8	Spi32T06	Spi32T06(0.84); Spi32T48(0.08); Spi32T7d(0.05)	lc032	#38B751
+mc0459	neuron_Atoh8	royalblue4	neuron	metacell		neuron_Atoh8	Spi32Rec	Spi32Rec(0.54); Spi32T00(0.33); Spi32T7d(0.08); Spi32T48(0.05)	lc032	#38B751
+mc0444	neuron_Atoh8	royalblue4	neuron	metacell	neuron_Atoh8|0.48;digestive_filaments|0.31;gland_1_Xbp|0.07;gland_3|0.07	neuron_Atoh8	Ref	Ref(0.54); Spi32T06(0.20); Spi32T00(0.17); Spi32Rec(0.07)	lc066	#DD67F9
+mc0454	neuron_Atoh8	royalblue4	neuron	metacell	neuron_Atoh8|1.00	neuron_Atoh8	Spi32Rec	Spi32Rec(0.32); Spi32T06(0.29); Spi32T00(0.18); Spi32T7d(0.18)	lc066	#DD67F9
+mc0453	neuron_Atoh8	royalblue4	neuron	metacell		neuron_Atoh8	Spi32T7d	Spi32T7d(0.91)	lc066	#DD67F9
+mc0465	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.80;gland_2|0.20	neuron_Isl	Spi32T7d	Spi32T7d(0.46); Spi32T06(0.23); Spi32Rec(0.10); Spi32T48(0.09); Spi32T00(0.08)	lc002	#BC439B
+mc0471	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.65;neuron_Pou4_2|0.18;neuron_Pou4_Otp|0.12;gland_2|0.06	neuron_Isl	Ref	Ref(0.47); Spi32T06(0.19); Spi32T00(0.14); Spi32T48(0.11); Spi32T7d(0.06)	lc002	#BC439B
+mc0487	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.91;neuron_Pou4_1|0.06	neuron_Isl	Ref	Ref(0.52); Spi32T7d(0.16); Spi32T48(0.14); Spi32T06(0.10); Spi32T00(0.06)	lc002	#BC439B
+mc0481	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.83;gland_3|0.13	neuron_Isl	Ref	Ref(0.56); Spi32T7d(0.11); Spi32T00(0.09); Spi32Rec(0.09); Spi32T06(0.07)	lc002	#BC439B
+mc0485	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.91	neuron_Isl	Ref	Ref(0.80); Spi32T00(0.07); Spi32T7d(0.05)	lc002	#BC439B
+mc0486	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.96	neuron_Isl	Ref	Ref(0.57); Spi32T48(0.17); Spi32T06(0.11); Spi32Rec(0.06)	lc002	#BC439B
+mc0491	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.71;neuron_Pou4_Otp|0.21	neuron_Isl	Ref	Ref(0.42); Spi32T7d(0.21); Spi32T06(0.18); Spi32T00(0.08); Spi32Rec(0.06)	lc002	#BC439B
+mc0440	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.82;gland_3|0.14	neuron_Isl	Ref	Ref(0.81); Spi32T48(0.07); Spi32T7d(0.06)	lc002	#BC439B
+mc0479	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.83;gland_2|0.11	neuron_Isl	Ref	Ref(0.64); Spi32T00(0.14); Spi32T06(0.11); Spi32T48(0.06)	lc002	#BC439B
+mc0490	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.77;gland_3|0.10;neuron_Pou4_1|0.07;neuron_Pou4_Otp|0.07	neuron_Isl	Ref	Ref(0.59); Spi32T48(0.14); Spi32T00(0.10); Spi32T7d(0.10); Spi32T06(0.08)	lc002	#BC439B
+mc0480	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.70;neuron_Pou4_Otp|0.24	neuron_Isl	Ref	Ref(0.74); Spi32T00(0.14); Spi32T48(0.08)	lc002	#BC439B
+mc0520	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.70;gland_2|0.20;gland_3|0.10	neuron_Isl	Spi32Rec	Spi32Rec(0.32); Spi32T06(0.23); Spi32T00(0.17); Ref(0.13); Spi32T7d(0.10)	lc002	#BC439B
+mc0495	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.96	neuron_Isl	Ref	Ref(0.93)	lc002	#BC439B
+mc0499	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.48;gland_2|0.43;neuron_Pou4_2|0.09	neuron_Isl	Ref	Ref(0.46); Spi32T06(0.18); Spi32T48(0.16); Spi32T7d(0.12); Spi32T00(0.06)	lc002	#BC439B
+mc0489	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.88;gland_2|0.08	neuron_Isl	Ref	Ref(0.42); Spi32T48(0.19); Spi32T7d(0.14); Spi32T00(0.12); Spi32Rec(0.08)	lc002	#BC439B
+mc0488	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.83;neuron_Pou4_Otp|0.10	neuron_Isl	Ref	Ref(0.71); Spi32T00(0.14); Spi32T48(0.10)	lc002	#BC439B
+mc0468	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.88;gland_2|0.12	neuron_Isl	Spi32T7d	Spi32T7d(0.31); Spi32T48(0.22); Spi32T06(0.18); Ref(0.16); Spi32Rec(0.12)	lc002	#BC439B
+mc0466	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.86;gland_2|0.14	neuron_Isl	Spi32T48	Spi32T48(0.28); Ref(0.22); Spi32T06(0.22); Spi32T7d(0.19); Spi32Rec(0.06)	lc002	#BC439B
+mc0500	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.85;gland_2|0.15	neuron_Isl	Ref	Ref(0.56); Spi32T06(0.19); Spi32T7d(0.11); Spi32T48(0.06); Spi32Rec(0.06)	lc002	#BC439B
+mc0464	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|1.00	neuron_Isl	Spi32T06	Spi32T06(0.33); Spi32T7d(0.29); Spi32T48(0.22); Spi32Rec(0.09)	lc002	#BC439B
+mc0437	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.76;gland_2|0.15	neuron_Isl	Ref	Ref(0.94)	lc011	#FF8B6C
+mc0438	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.87;gland_3|0.07	neuron_Isl	Ref	Ref(0.98)	lc011	#FF8B6C
+mc0441	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.50;gland_3|0.23;gland_2|0.15;neuron_Pou4_2|0.08	neuron_Isl	Ref	Ref(0.90)	lc011	#FF8B6C
+mc0443	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.58;gland_2|0.24;gland_3|0.13	neuron_Isl	Ref	Ref(0.79); Spi32T00(0.12); Spi32T06(0.06)	lc011	#FF8B6C
+mc0463	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|1.00	neuron_Isl	Spi32T00	Spi32T00(0.26); Spi32T06(0.23); Spi32T7d(0.19); Spi32Rec(0.18); Ref(0.09)	lc011	#FF8B6C
+mc0494	neuron_Isl	steelblue1	neuron	metacell	neuron_Isl|0.65;gland_2|0.22;gland_3|0.13	neuron_Isl	Ref	Ref(0.72); Spi32T48(0.12); Spi32T00(0.09); Spi32Rec(0.06)	lc011	#FF8B6C
+mc0496	neuron_Isl	steelblue1	neuron	metacell	gland_2|0.74;gland_3|0.18	neuron_Isl	Ref	Ref(0.81); Spi32T06(0.06); Spi32T7d(0.06)	lc011	#FF8B6C
+mc0524	neuron_Isl	steelblue1	neuron	metacell		neuron_Isl	Spi32Rec	Spi32Rec(0.38); Spi32T06(0.23); Spi32T7d(0.21); Spi32T00(0.15)	lc011	#FF8B6C
+mc0477	neuron_Isl	steelblue1	neuron	metacell	gland_2|0.50;neuron_Pou4_2|0.38;neuron_Isl|0.06;gland_3|0.06	neuron_Isl	Ref	Ref(0.37); Spi32T7d(0.16); Spi32T00(0.14); Spi32T48(0.14); Spi32T06(0.12)	lc002	#BC439B
+mc0478	neuron_Isl	steelblue1	neuron	metacell	gland_2|0.83;neuron_Pou4_2|0.08;neuron_Isl|0.08	neuron_Isl	Ref	Ref(0.40); Spi32T06(0.23); Spi32T7d(0.17); Spi32T00(0.07); Spi32T48(0.07)	lc002	#BC439B
+mc0476	neuron_Isl	steelblue1	neuron	metacell	gland_2|0.45;neuron_Pou4_2|0.36;neuron_Isl|0.09;gland_1_Xbp|0.09	neuron_Isl	Ref	Ref(0.39); Spi32T48(0.21); Spi32T7d(0.14); Spi32Rec(0.11); Spi32T00(0.07)	lc002	#BC439B
+mc0467	neuron_Isl	steelblue1	neuron	metacell	gland_2|1.00	neuron_Isl	Spi32T48	Spi32T48(0.26); Spi32T7d(0.26); Spi32T06(0.24); Ref(0.09); Spi32T00(0.09)	lc002	#BC439B
+mc0412	neuron_Isl_Nkx6	steelblue2	neuron	metacell	neuron_Isl_Nkx6|0.99	neuron_Isl_Nkx6	Ref	Ref(0.64); Spi32T00(0.09); Spi32T7d(0.08); Spi32Rec(0.07); Spi32T06(0.06)	lc059	#6D4CDE
+mc0413	neuron_Isl_Nkx6	steelblue2	neuron	metacell	neuron_Isl_Nkx6|0.94;gland_2|0.06	neuron_Isl_Nkx6	Ref	Ref(0.93)	lc059	#6D4CDE
+mc0472	neuron_Isl_Nkx6	steelblue2	neuron	metacell		neuron_Isl_Nkx6	Spi32T48	Spi32T48(0.30); Spi32T00(0.21); Spi32T7d(0.21); Spi32T06(0.14); Spi32Rec(0.14)	lc059	#6D4CDE
+mc0542	gland_1_Xbp	sienna1	secretory	metacell	gland_1_Xbp|1.00	gland_1_Xbp	Ref	Ref(0.33); Spi32T48(0.21); Spi32T06(0.16); Spi32Rec(0.14); Spi32T7d(0.11)	lc060	#7F4CE3
+mc0543	gland_1_Xbp	sienna1	secretory	metacell	gland_1_Xbp|1.00	gland_1_Xbp	Ref	Ref(0.70); Spi32T00(0.11); Spi32T48(0.07); Spi32T7d(0.06)	lc060	#7F4CE3
+mc0434	gland_2	sienna2	secretory	metacell	gland_2|0.44;gland_3|0.38;neuron_Isl|0.14	gland_2	Ref	Ref(0.96)	lc050	#8CCFFF
+mc0516	gland_2	sienna2	secretory	metacell	gland_3|0.71;gland_2|0.29	gland_2	Spi32Rec	Spi32Rec(0.33); Spi32T00(0.20); Spi32T06(0.17); Ref(0.13); Spi32T48(0.11)	lc050	#8CCFFF
+mc0526	gland_2	sienna2	secretory	metacell		gland_2	Spi32T06	Spi32T06(0.81); Spi32T00(0.09); Spi32Rec(0.07)	lc050	#8CCFFF
+mc0527	gland_2	sienna2	secretory	metacell		gland_2	Spi32T48	Spi32T48(0.91)	lc050	#8CCFFF
+mc0525	gland_2	sienna2	secretory	metacell		gland_2	Spi32T7d	Spi32T7d(0.68); Spi32T00(0.26)	lc050	#8CCFFF
+mc0498	gland_2	sienna2	secretory	metacell	gland_2|0.52;neuron_Isl|0.44	gland_2	Ref	Ref(0.41); Spi32T48(0.30); Spi32T7d(0.13); Spi32T06(0.08); Spi32T00(0.07)	lc055	#4D4ED5
+mc0433	gland_2	sienna2	secretory	metacell	gland_2|0.45;gland_3|0.32;digestive_filaments|0.06	gland_3	Ref	Ref(0.90); Spi32T00(0.05)	lc035	#388438
+mc0513	gland_2	sienna2	secretory	metacell	gland_2|0.75;gland_3|0.25	neuron_Isl	Spi32Rec	Spi32Rec(0.45); Spi32T00(0.20); Spi32T06(0.14); Ref(0.09); Spi32T7d(0.09)	lc011	#FF8B6C
+mc0522	gland_2	sienna2	secretory	metacell	gland_3|0.50;neuron_Isl|0.25;gland_2|0.25	neuron_Isl	Spi32Rec	Spi32Rec(0.33); Spi32T7d(0.19); Spi32T06(0.17); Spi32T00(0.14); Ref(0.11)	lc002	#BC439B
+mc0435	gland_3	sienna3	secretory	metacell	gland_3|0.83;gland_2|0.11	gland_3	Ref	Ref(0.99)	lc035	#388438
+mc0436	gland_3	sienna3	secretory	metacell	gland_3|0.69;gland_2|0.28	gland_3	Ref	Ref(0.95)	lc035	#388438
+mc0528	gland_3	sienna3	secretory	metacell		gland_3	Spi32T7d	Spi32T7d(0.31); Spi32T48(0.29); Spi32T06(0.19); Spi32T00(0.10); Spi32Rec(0.10)	lc035	#388438
+mc0517	gland_3	sienna3	secretory	metacell	gland_3|0.36;gland_2|0.27;gland_1_Xbp|0.18;digestive_filaments|0.09;immune_macrophage_like_2|0.09	neuron_Isl	Spi32Rec	Spi32Rec(0.39); Ref(0.18); Spi32T00(0.18); Spi32T06(0.10); Spi32T48(0.08)	lc011	#FF8B6C
+mc0518	gland_3	sienna3	secretory	metacell	gland_3|0.40;neurosecretory_progenitors|0.20;gland_1_Xbp|0.20;gland_2|0.20	neuron_Isl	Spi32Rec	Spi32Rec(0.28); Spi32T00(0.23); Ref(0.13); Spi32T06(0.13); Spi32T48(0.13)	lc011	#FF8B6C
+mc0530	gland_4	sienna4	secretory	metacell		neuron_Isl	Spi32T00	Spi32T00(0.29); Spi32T06(0.24); Spi32T48(0.21); Spi32T7d(0.18); Spi32Rec(0.08)	lc011	#FF8B6C
+mc0514	gland_5	tan1	secretory	metacell	gland_2|0.75;gland_3|0.25	neuron_Isl	Spi32Rec	Spi32Rec(0.49); Spi32T48(0.15); Spi32T00(0.13); Ref(0.10); Spi32T7d(0.08)	lc011	#FF8B6C
+mc0512	gland_5	tan1	secretory	metacell	gland_2|0.50;gland_3|0.40;neuron_Isl|0.10	neuron_Isl	Spi32Rec	Spi32Rec(0.44); Ref(0.28); Spi32T00(0.11); Spi32T06(0.11); Spi32T7d(0.06)	lc011	#FF8B6C
+mc0492	gland_6	tan2	secretory	metacell	gland_2|0.79;neuron_Isl|0.09;gland_3|0.08	gland_2	Ref	Ref(0.80); Spi32T7d(0.11); Spi32T00(0.06)	lc055	#4D4ED5
+mc0473	gland_6	tan2	secretory	metacell	gland_2|1.00	gland_2	Spi32T06	Spi32T06(0.41); Spi32T48(0.31); Spi32T7d(0.18)	lc055	#4D4ED5
+mc0529	gland_7	tan3	secretory	metacell	gland_2|0.65;neurosecretory_progenitors|0.15;gland_3|0.10	gland_3	Ref	Ref(0.29); Spi32Rec(0.17); Spi32T48(0.16); Spi32T00(0.14); Spi32T06(0.14)	lc035	#388438
+mc0497	gland_7	tan3	secretory	metacell	gland_3|0.76;gland_2|0.14;neuron_Isl|0.05	gland_3	Ref	Ref(0.66); Spi32T00(0.12); Spi32T48(0.11); Spi32T06(0.06)	lc035	#388438
+mc0546	cnidocyte	mediumorchid3	secretory	metacell	cnidocyte|1.00	cnidocyte	Spi32T00	Spi32T00(0.28); Ref(0.20); Spi32T48(0.20); Spi32T7d(0.15); Spi32T06(0.09)	lc064	#C353F3
+mc0545	cnidocyte	mediumorchid3	secretory	metacell	cnidocyte|1.00	cnidocyte	Spi32T00	Spi32T00(0.35); Ref(0.27); Spi32T06(0.15); Spi32T48(0.09); Spi32T7d(0.08)	lc064	#C353F3
+mc0429	immune_1	plum1	immune	metacell	immune_nascent|0.97	immune_nascent	Ref	Ref(0.97)	lc053	#5E75F6
+mc0430	immune_1	plum1	immune	metacell	immune_nascent|1.00	immune_nascent	Ref	Ref(0.97)	lc053	#5E75F6
+mc0531	immune_1	plum1	immune	metacell	immune_nascent|1.00	immune_nascent	Spi32T06	Spi32T06(0.32); Spi32Rec(0.26); Spi32T00(0.24); Spi32T7d(0.12)	lc053	#5E75F6
+mc0537	immune_2	plum2	immune	metacell	immune_macrophage|1.00	immune_macrophage	Ref	Ref(0.35); Spi32T7d(0.25); Spi32Rec(0.20); Spi32T00(0.10); Spi32T06(0.09)	lc065	#D15CF6
+mc0538	immune_2	plum2	immune	metacell	immune_macrophage|0.71;immune_nascent|0.17;immune_macrophage_like_2|0.12	immune_macrophage	Ref	Ref(0.34); Spi32T7d(0.19); Spi32T00(0.14); Spi32T48(0.13); Spi32Rec(0.11)	lc065	#D15CF6
+mc0428	immune_3	plum3	immune	metacell	immune_macrophage_like_1|0.99	immune_macrophage_like_1	Ref	Ref(0.98)	lc047	#9AECFF
+mc0533	immune_3	plum3	immune	metacell	immune_macrophage_like_1|1.00	immune_macrophage_like_1	Ref	Ref(0.49); Spi32T06(0.21); Spi32T48(0.14); Spi32T7d(0.07)	lc047	#9AECFF
+mc0532	immune_3	plum3	immune	metacell	immune_macrophage_like_1|1.00	immune_macrophage_like_1	Spi32T48	Spi32T48(0.21); Ref(0.19); Spi32T7d(0.19); Spi32Rec(0.16); Spi32T06(0.15)	lc047	#9AECFF
+mc0535	immune_3	plum3	immune	metacell		immune_macrophage_like_1	Spi32T7d	Spi32T7d(0.32); Spi32T48(0.31); Spi32T06(0.26); Spi32Rec(0.09)	lc047	#9AECFF
+mc0534	immune_3	plum3	immune	metacell		immune_macrophage_like_1	Spi32T00	Spi32T00(0.55); Spi32Rec(0.18); Spi32T7d(0.14); Spi32T48(0.09)	lc047	#9AECFF
+mc0536	immune_4	plum4	immune	metacell	immune_macrophage_like_2|0.94	immune_macrophage_like_2	Ref	Ref(0.51); Spi32T7d(0.13); Spi32Rec(0.13); Spi32T00(0.11); Spi32T48(0.08)	lc068	#F384FD
+mc0200	germline	khaki2	germline	metacell	germline_oocytes_1|1.00	germline_oocytes_1	Ref	Ref(0.62); Spi32T00(0.21); Spi32T7d(0.07)	lc027	#40F884
+mc0199	germline	khaki2	germline	metacell	germline_oocytes_1|1.00	germline_oocytes_1	Ref	Ref(0.98)	lc027	#40F884
+mc0379	germline	khaki2	germline	metacell	germline_oocytes_1|0.83;gastrodermis|0.17	germline_oocytes_1	Spi32T00	Spi32T00(0.23); Spi32Rec(0.20); Spi32T7d(0.17); Ref(0.15); Spi32T06(0.15)	lc027	#40F884
+mc0266	germline	khaki2	germline	metacell		germline_oocytes_1	Spi32T48	Spi32T48(0.55); Spi32Rec(0.18); Spi32T00(0.12); Spi32T06(0.10)	lc027	#40F884
+mc0270	germline	khaki2	germline	metacell		germline_oocytes_1	Spi32T48	Spi32T48(0.48); Spi32T06(0.33); Spi32Rec(0.13)	lc027	#40F884
+mc0269	germline	khaki2	germline	metacell		germline_oocytes_1	Spi32T48	Spi32T48(0.56); Spi32Rec(0.41)	lc027	#40F884
+mc0267	germline	khaki2	germline	metacell		germline_oocytes_1	Spi32T00	Spi32T00(0.83); Spi32T7d(0.15)	lc027	#40F884
