@@ -91,7 +91,7 @@ seu_pca_var_total = sum(seu_pca_var)
 seu_pca_var_exp = seu_pca_var / seu_pca_var_total
 seu_pca_var_exp_cum = cumsum(seu_pca_var_exp)
 # select proper number of PCs
-seu_num_pcs_v = find_pca_elbow(seu@reductions$pca@stdev)
+seu_num_pcs_v = find_pca_elbow(seu@reductions$pca@stdev)  # from ../scripts/helper.R script
 seu_num_pcs = seu_num_pcs_v["First derivative"]
 
 # 4. Leiden clustering combining Spis01 and Spis02+Spis03, to annotate the latter two samples
@@ -236,7 +236,7 @@ seu_h = Seurat::NormalizeData(seu_h)
 seu_r = Seurat::NormalizeData(seu_r)
 
 # find anchors
-seu_num_pcs_v = find_pca_elbow(seu_r@reductions$pca@stdev)
+seu_num_pcs_v = find_pca_elbow(seu_r@reductions$pca@stdev) # from ../scripts/helper.R script
 seu_num_pcs = seu_num_pcs_v["First derivative"]
 seu_anchors = Seurat::FindTransferAnchors(
 	reference = seu_r,
