@@ -1,0 +1,15 @@
+cluster	cell_type	color	condition_top	condition_string	ref_cell_type	ref_cell_type_string
+mcma.0014	gastrodermis_alga_hosting	darkolivegreen3	Spi32T00	Spi32T00(0.58); Spi32T48(0.23); Spi32T7d(0.19)	gastrodermis_alga_hosting	gastrodermis_alga_hosting(1.00)
+mcma.0011	gastrodermis_alga_hosting	darkolivegreen3	Spi32T00	Spi32T00(0.45); Spi32T48(0.41); Spi32T06(0.05); Spi32T7d(0.05); Spi32Rec(0.05)	gastrodermis_alga_hosting	gastrodermis_alga_hosting(0.98)
+mcma.0012	gastrodermis_alga_hosting	darkolivegreen3	Spi32T48	Spi32T48(0.42); Spi32Rec(0.27); Spi32T00(0.22); Spi32T7d(0.08)	gastrodermis_alga_hosting	gastrodermis_alga_hosting(1.00)
+mcma.0013	gastrodermis_alga_hosting	darkolivegreen3	Spi32T00	Spi32T00(0.90); Spi32T48(0.05); Spi32T7d(0.03); Spi32Rec(0.02)	gastrodermis_alga_hosting	gastrodermis_alga_hosting(1.00)
+mcma.0010	gastrodermis_alga_hosting	darkolivegreen3	Spi32T06	Spi32T06(0.44); Spi32T00(0.35); Spi32T48(0.11); Spi32T7d(0.09); Spi32Rec(0.01)	gastrodermis_alga_hosting	gastrodermis_alga_hosting(1.00)
+mcma.0004	unknown	snow3	Spi32T7d	Spi32T7d(0.75); Spi32T06(0.12); Spi32T00(0.05); Spi32T48(0.05); Spi32Rec(0.04)	NA	
+mcma.0003	unknown	snow3	Spi32T7d	Spi32T7d(0.79); Spi32T06(0.12); Spi32T48(0.06); Spi32T00(0.03)	NA	
+mcma.0005	unknown	snow3	Spi32T7d	Spi32T7d(0.73); Spi32T48(0.12); Spi32T06(0.08); Spi32T00(0.06)	NA	
+mcma.0002	unknown	snow3	Spi32T7d	Spi32T7d(0.46); Spi32T06(0.32); Spi32T48(0.11); Spi32T00(0.05); Spi32Rec(0.05)	NA	
+mcma.0001	gastrodermis	wheat1	Spi32T7d	Spi32T7d(0.44); Spi32T48(0.35); Spi32T00(0.15); Spi32T06(0.03); Spi32Rec(0.03)	gastrodermis	gastrodermis(0.86); gastrodermis_alga_hosting(0.14)
+mcma.0007	gastrodermis	wheat1	Spi32Rec	Spi32Rec(0.97); Spi32T00(0.01); Spi32T7d(0.01)	gastrodermis	gastrodermis(1.00)
+mcma.0008	gastrodermis	wheat1	Spi32Rec	Spi32Rec(0.94); Spi32T00(0.03); Spi32T48(0.02)	gastrodermis	gastrodermis(1.00)
+mcma.0006	gastrodermis	wheat1	Spi32Rec	Spi32Rec(0.84); Spi32T00(0.14); Spi32T48(0.01)	gastrodermis	gastrodermis(0.92)
+mcma.0009	gastrodermis	wheat1	Spi32Rec	Spi32Rec(0.88); Spi32T00(0.05); Spi32T7d(0.04); Spi32T48(0.03)	gastrodermis	gastrodermis(1.00)
