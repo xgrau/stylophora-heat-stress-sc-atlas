@@ -3,13 +3,13 @@
 - [Introduction](#introduction)
   - [What you'll find in this repository](#what-youll-find-in-this-repository)
   - [Accessing the raw expression data](#accessing-the-raw-expression-data)
-  - [Analyses](#analyses)
-    - [Annotation of cell types in the heat stress transcriptomic time-course](#annotation-of-cell-types-in-the-heat-stress-transcriptomic-time-course)
-    - [Analysis of metacells of the heat stress time-course](#analysis-of-metacells-of-the-heat-stress-time-course)
-    - [Annotation the alga-validated transcriptomic stress time-course (MARS-seq)](#annotation-the-alga-validated-transcriptomic-stress-time-course-mars-seq)
-  - [Comparative genomic analyses](#comparative-genomic-analyses)
-    - [LePin phylogenetic analysis](#lepin-phylogenetic-analysis)
-    - [Whole-genome alignments](#whole-genome-alignments)
+- [Single-cell transcriptomic analysis](#single-cell-transcriptomic-analysis)
+  - [Annotation of cell types in the heat stress transcriptomic time-course](#annotation-of-cell-types-in-the-heat-stress-transcriptomic-time-course)
+  - [Analysis of metacells of the heat stress time-course](#analysis-of-metacells-of-the-heat-stress-time-course)
+  - [Annotation the alga-validated transcriptomic stress time-course (MARS-seq)](#annotation-the-alga-validated-transcriptomic-stress-time-course-mars-seq)
+- [Comparative genomic analysis](#comparative-genomic-analysis)
+  - [LePin gene phylogeny](#lepin-gene-phylogeny)
+  - [Whole-genome alignments](#whole-genome-alignments)
 - [Coda](#coda)
 
 
@@ -43,9 +43,9 @@ We provide the following data:
 
 If you have any queries, feel free to let me know in the [Issues section](https://github.com/sebepedroslab/stylophora-heat-stress-sc-atlas/issues).
 
-### Analyses
+## Single-cell transcriptomic analysis
 
-#### Annotation of cell types in the heat stress transcriptomic time-course
+### Annotation of cell types in the heat stress transcriptomic time-course
 
 At this step, we are working with three single-cell RNA-seq samples, all of them generated from whole-organism samples using 10x:
 
@@ -142,7 +142,7 @@ seu@meta.data$metacell = seu_mcs_pca_v [ rownames(seu@meta.data) ]
 
 After cross-tabulating the leiden clusters and the integrated metacells, and manually curating the cell type names, we produce the metacell annotation table ([`annot.tsSpis.mcs_curated.csv`](results_scatlas/results_tsSpis_metacell_integrate/annot.tsSpis.mcs_curated.csv)), and an integrated Seurat object ([dat.tsSpis.seurat_integrated.rds](results_scatlas/results_tsSpis_metacell_integrate/dat.tsSpis.seurat_integrated.rds)).
 
-#### Analysis of metacells of the heat stress time-course
+### Analysis of metacells of the heat stress time-course
 
 After using the reference sample `Spis01` for cell type annotation, we remove it from the UMI matrices and focus only on the transcriptomic time-course samples (`Spis02` and `Spis03`).
 
@@ -217,7 +217,7 @@ Rscript s11_gene_modules_wgcna.R
 Rscript s12_gene_modules_analysis.R  
 ```
 
-#### Annotation the alga-validated transcriptomic stress time-course (MARS-seq)
+### Annotation the alga-validated transcriptomic stress time-course (MARS-seq)
 
 We comapred the cell transcriptomes from the alga-validated heat stress time-course to the annotated whole-organism time-course, to validate annotations and assign cell type labels. 
 
@@ -292,9 +292,9 @@ seu@meta.data$metacell = NA
 seu@meta.data$metacell = seu_mcs_pca_v [ rownames(seu@meta.data) ]
 ```
 
-### Comparative genomic analyses
+## Comparative genomic analysis
 
-#### LePin phylogenetic analysis
+### LePin gene phylogeny
 
 Phylogenetic tree of *LePin*, a *Xenia* sp C-type lectin related to symbiont acquisition (from [Hu et al. 2023](https://www.nature.com/articles/s41564-023-01397-9)).
 
@@ -313,7 +313,7 @@ bash qsub_alignment.sh results_gene_trees_lepin/hits.anthozoaogdb.fasta 20
 cat ../data/reference/*pfamscan_archs.csv | fgrep -w -f results_gene_trees_lepin/hits.anthozoaogdb.txt - > results_gene_trees_lepin/hits.anthozoaogdb.pfamscan.csv
 ```
 
-#### Whole-genome alignments
+### Whole-genome alignments
 
 Whole-genome analysis of Pocilloporidae corals using Cactus and the HAL toolkit, and PHAST for PhyloP and PhastCons calculations. To run from `results_genomic_analysis`.
 
