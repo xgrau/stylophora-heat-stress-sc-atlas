@@ -39,7 +39,7 @@ This repository is organised as follows:
 We provide the following data:
 
 - Matrix Market-style UMI matrices (`.mtx.gz`) and cell-level metadata in [`results_scatlas/data`](results_scatlas/data), both for the whole-organism single-cell transcriptome (10x dataset) and the validated alga-positive single-cell transcriptome (MARS-seq).
-- Seurat objects with the raw UMI counts and cell-level metadata: [`dat.tsSpis.seurat_final.rds`](results_scatlas/results_tsSpis_metacell_analysis/). Due to space constraints, this object lacks SCT-corrected counts, dimensionality reductions, graphs, etc. The complete object with all slots is available at NCBI's [GSE repository](XXX). You should download it from there and replace the one bundled in this repository.
+- Seurat objects with the raw UMI counts and cell-level metadata: [`dat.tsSpis.seurat_final.rds`](results_scatlas/results_tsSpis_metacell_analysis/). Due to space constraints, this object lacks SCT-corrected counts, dimensionality reductions, graphs, etc.; the complete object can be re-created using the [`results_scatlas/s01_metacell_analysis_post_integration.R`](results_scatlas/s01_metacell_analysis_post_integration.R) script provided here.
 
 If you have any queries, feel free to let me know in the [Issues section](https://github.com/sebepedroslab/stylophora-heat-stress-sc-atlas/issues).
 
