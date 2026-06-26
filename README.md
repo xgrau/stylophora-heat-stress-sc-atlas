@@ -217,6 +217,12 @@ Rscript s11_gene_modules_wgcna.R
 Rscript s12_gene_modules_analysis.R  
 ```
 
+5. Batch effect testing with `scCODA` and `pertpy`:
+
+```bash
+python s04_sccoda_batch_effects.py
+```
+
 ### Annotation the alga-validated transcriptomic stress time-course (MARS-seq)
 
 We comapred the cell transcriptomes from the alga-validated heat stress time-course to the annotated whole-organism time-course, to validate annotations and assign cell type labels. 
