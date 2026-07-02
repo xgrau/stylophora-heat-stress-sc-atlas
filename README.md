@@ -21,9 +21,9 @@ This repository contains code and essential data to reproduce the analysis of ou
 
 Here, we present single-cell transcriptomic atlas of the transcriptional response to heat stress and recovery in the tropical stony coral *Stylophora pistillata*.
 
-![Picture of *Stylophora pistillata* (left, taken by Shani Levy) and schematic depiction of the experimental time-course of heat stress and recovery used in this study (right)](data/images/timecourse.png)
+![Picture of *Stylophora pistillata* (left, taken by H. Nativ) and schematic depiction of the experimental time-course of heat stress and recovery used in this study (right)](data/images/timecourse.png)
 
-> Picture of *Stylophora pistillata* (left, taken by Shani Levy) and schematic depiction of the experimental time-course of heat stress and recovery used in this study (right)
+> Picture of *Stylophora pistillata* (left, taken by H. Nativ) and schematic depiction of the experimental time-course of heat stress and recovery used in this study (right)
 
 ### What you'll find in this repository
 
