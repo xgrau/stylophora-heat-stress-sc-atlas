@@ -17,7 +17,7 @@
 
 This repository contains code and essential data to reproduce the analysis of our manuscript:
 
-> **Cell-resolved gene expression dynamics of coral heat stress and recovery (Grau-Bové et al. 2026, submitted)**
+> **Cell-resolved transcriptional responses during coral heat stress and recovery (Grau-Bové et al. 2026, submitted)**
 
 Here, we present single-cell transcriptomic atlas of the transcriptional response to heat stress and recovery in the tropical stony coral *Stylophora pistillata*.
 
